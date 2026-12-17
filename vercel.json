@@ -1,6 +1,7 @@
 {
   "outputDirectory": "desktop/src-tauri/resources/offline/frontend",
   "rewrites": [
-    { "source": "/js/config.js", "destination": "/api/config" }
+    { "source": "/js/config.js", "destination": "/api/config" },
+    { "source": "/api/:path*", "destination": "https://penpot-7agg.onrender.com/api/:path*" }
   ]
 }
