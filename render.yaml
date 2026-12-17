@@ -2,7 +2,7 @@ services:
   - type: web
     name: penpot-backend
     env: docker
-    dockerfilePath: Dockerfile
+    dockerfilePath: desktop/Dockerfile
     dockerContext: .
     plan: free
     healthCheckPath: /readyz
