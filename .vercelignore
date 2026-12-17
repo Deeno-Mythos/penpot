@@ -1,0 +1,11 @@
+.git
+.gitignore
+node_modules
+desktop/src-tauri/target
+desktop/src-tauri/gen
+native-prototype
+data
+*.db
+.env
+.env.local
+Dockerfile.bak
