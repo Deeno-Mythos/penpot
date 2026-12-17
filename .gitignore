@@ -1,0 +1,22 @@
+# Secrets
+.env
+*.env.local
+
+# Rust build artifacts
+desktop/src-tauri/target/
+**/target/
+
+# Tauri generated
+desktop/src-tauri/gen/
+
+# Node
+node_modules/
+
+# Local data
+data/
+*.db
+native-prototype/
+
+# OS
+.DS_Store
+Thumbs.db

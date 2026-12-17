@@ -1,0 +1,49 @@
+services:
+  - type: web
+    name: penpot-backend
+    env: docker
+    dockerfilePath: desktop/Dockerfile
+    dockerContext: desktop
+    plan: free
+    healthCheckPath: /readyz
+    envVars:
+      - key: PENPOT_BIND
+        value: 0.0.0.0
+      - key: PENPOT_PORT
+        value: 10000
+      - key: PENPOT_PUBLIC_URI
+        sync: false
+      - key: PENPOT_CORS_ORIGINS
+        sync: false
+      - key: PENPOT_DB_PATH
+        value: /data/penpot.db
+      - key: PENPOT_ASSETS_DIR
+        value: /data/assets
+      - key: PENPOT_FRONTEND_DIR
+        value: /app/frontend
+      - key: S3_ENDPOINT
+        sync: false
+      - key: S3_BUCKET
+        sync: false
+      - key: S3_REGION
+        sync: false
+      - key: S3_ACCESS_KEY
+        sync: false
+      - key: S3_SECRET_KEY
+        sync: false
+      - key: S3_FORCE_PATH_STYLE
+        value: "true"
+    disk:
+      name: penpot-data
+      mountPath: /data
+      sizeGB: 1
+  - type: cron
+    name: penpot-keepalive
+    env: image
+    image:
+      url: curlimages/curl:latest
+    schedule: "*/10 * * * *"
+    command: "curl -fsS $PENPOT_BACKEND_URL/readyz >/dev/null"
+    envVars:
+      - key: PENPOT_BACKEND_URL
+        sync: false

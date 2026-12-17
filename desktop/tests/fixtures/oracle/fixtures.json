@@ -1,0 +1,6676 @@
+{
+ "base": "http://127.0.0.1:6060",
+ "calls": [
+  {
+   "command": "prepare-register-profile",
+   "method": "POST",
+   "params": [
+    "^ ",
+    "~:fullname",
+    "Oracle User",
+    "~:email",
+    "oracle-2374b91907@local.test",
+    "~:password",
+    "Oracle-Pass-123!"
+   ],
+   "status": 200,
+   "response": {
+    "token": "eyJhbGciOiJBMjU2S1ciLCJlbmMiOiJBMjU2R0NNIn0.d5YuYiJkIjcfatUGvf5A2botLSgB4zr4dI8LiVYxT9aJSqb5CtPiRA.LhVLRHqSBB7aqBvG.6qfIcfaNux_RmgXis8nJtRyW_o4stol6WUqaGraqCi4PNmfg3l9jKV_ArH9BfCfnA1Whd_A2va1-JVM5pIAYD5A1EMBv8jD1W4z0XL952yqzOZWSBNL2M8fAbYcuqYn_ik5f8h10rHLlbQkOxdtE3mbbFB4KFEdZp__ROEGCfQy4t0gEtWftA5N4SJbkWJtXkxcdFcMLbg946HQLIg8jc8nBGlTd_maqFy4cqpcCr5IVeQ6NiS79fpBdpEQcYEb8fBW6alPsgaqmSO0OzDCmr54MBACGJoWj66U875ux95LJDQ.mJFaQf7cQEJ3523Mm9Lhmw"
+   }
+  },
+  {
+   "command": "register-profile",
+   "method": "POST",
+   "params": [
+    "^ ",
+    "~:token",
+    "eyJhbGciOiJBMjU2S1ciLCJlbmMiOiJBMjU2R0NNIn0.d5YuYiJkIjcfatUGvf5A2botLSgB4zr4dI8LiVYxT9aJSqb5CtPiRA.LhVLRHqSBB7aqBvG.6qfIcfaNux_RmgXis8nJtRyW_o4stol6WUqaGraqCi4PNmfg3l9jKV_ArH9BfCfnA1Whd_A2va1-JVM5pIAYD5A1EMBv8jD1W4z0XL952yqzOZWSBNL2M8fAbYcuqYn_ik5f8h10rHLlbQkOxdtE3mbbFB4KFEdZp__ROEGCfQy4t0gEtWftA5N4SJbkWJtXkxcdFcMLbg946HQLIg8jc8nBGlTd_maqFy4cqpcCr5IVeQ6NiS79fpBdpEQcYEb8fBW6alPsgaqmSO0OzDCmr54MBACGJoWj66U875ux95LJDQ.mJFaQf7cQEJ3523Mm9Lhmw"
+   ],
+   "status": 200,
+   "response": {
+    "email": "oracle-2374b91907@local.test",
+    "is-demo": false,
+    "auth-backend": "penpot",
+    "fullname": "Oracle User",
+    "modified-at": [
+     "inst",
+     1797452617841
+    ],
+    "lang": "",
+    "is-active": true,
+    "default-project-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af1cae34"
+    ],
+    "id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af1c0cf2"
+    ],
+    "is-muted": false,
+    "default-team-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af1cae33"
+    ],
+    "created-at": [
+     "inst",
+     1797452617841
+    ],
+    "is-blocked": false,
+    "props": {
+     "nudge": {
+      "big": 10,
+      "small": 1
+     },
+     "v2-info-shown": true,
+     "viewed-tutorial?": false,
+     "viewed-walkthrough?": false,
+     "release-notes-viewed": "2.18"
+    }
+   }
+  },
+  {
+   "command": "login-with-password",
+   "method": "POST",
+   "params": [
+    "^ ",
+    "~:email",
+    "oracle-2374b91907@local.test",
+    "~:password",
+    "Oracle-Pass-123!"
+   ],
+   "status": 200,
+   "response": {
+    "is-admin": false,
+    "email": "oracle-2374b91907@local.test",
+    "is-demo": false,
+    "auth-backend": "penpot",
+    "fullname": "Oracle User",
+    "modified-at": [
+     "inst",
+     1797452617841
+    ],
+    "lang": "",
+    "is-active": true,
+    "default-project-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af1cae34"
+    ],
+    "id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af1c0cf2"
+    ],
+    "is-muted": false,
+    "default-team-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af1cae33"
+    ],
+    "created-at": [
+     "inst",
+     1797452617841
+    ],
+    "is-blocked": false,
+    "props": {
+     "nudge": {
+      "big": 10,
+      "small": 1
+     },
+     "v2-info-shown": true,
+     "viewed-tutorial?": false,
+     "viewed-walkthrough?": false,
+     "release-notes-viewed": "2.18"
+    }
+   }
+  },
+  {
+   "command": "get-profile",
+   "method": "GET",
+   "params": null,
+   "status": 200,
+   "response": {
+    "email": "oracle-2374b91907@local.test",
+    "is-demo": false,
+    "auth-backend": "penpot",
+    "fullname": "Oracle User",
+    "modified-at": [
+     "inst",
+     1797452617841
+    ],
+    "lang": "",
+    "is-active": true,
+    "default-project-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af1cae34"
+    ],
+    "id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af1c0cf2"
+    ],
+    "is-muted": false,
+    "default-team-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af1cae33"
+    ],
+    "created-at": [
+     "inst",
+     1797452617841
+    ],
+    "is-blocked": false,
+    "props": {
+     "nudge": {
+      "big": 10,
+      "small": 1
+     },
+     "v2-info-shown": true,
+     "viewed-tutorial?": false,
+     "viewed-walkthrough?": false,
+     "release-notes-viewed": "2.18"
+    }
+   }
+  },
+  {
+   "command": "get-teams",
+   "method": "GET",
+   "params": null,
+   "status": 200,
+   "response": [
+    {
+     "features": {
+      "__tag": "~#set",
+      "val": [
+       "fdata/path-data",
+       "plugins/runtime",
+       "design-tokens/v1",
+       "variants/v1",
+       "layout/grid",
+       "styles/v2",
+       "fdata/objects-map",
+       "tokens/numeric-input",
+       "render-wasm/v1",
+       "components/v2",
+       "fdata/shape-data-type"
+      ]
+     },
+     "permissions": {
+      "type": [
+       "kw",
+       "membership"
+      ],
+      "is-owner": true,
+      "is-admin": true,
+      "can-edit": true
+     },
+     "name": "Default",
+     "modified-at": [
+      "inst",
+      1797452617842
+     ],
+     "id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af1cae33"
+     ],
+     "created-at": [
+      "inst",
+      1797452617842
+     ],
+     "is-default": true
+    }
+   ]
+  },
+  {
+   "command": "create-team",
+   "method": "POST",
+   "params": [
+    "^ ",
+    "~:name",
+    "Oracle Team"
+   ],
+   "status": 200,
+   "response": {
+    "id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af324631"
+    ],
+    "created-at": [
+     "inst",
+     1797452617930
+    ],
+    "modified-at": [
+     "inst",
+     1797452617930
+    ],
+    "name": "Oracle Team",
+    "is-default": false,
+    "features": {
+     "__tag": "~#set",
+     "val": [
+      "design-tokens/v1",
+      "variants/v1",
+      "layout/grid",
+      "fdata/objects-map",
+      "components/v2"
+     ]
+    },
+    "default-project-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af329c1a"
+    ]
+   }
+  },
+  {
+   "command": "get-teams",
+   "method": "GET",
+   "params": null,
+   "status": 200,
+   "response": [
+    {
+     "features": {
+      "__tag": "~#set",
+      "val": [
+       "fdata/path-data",
+       "plugins/runtime",
+       "design-tokens/v1",
+       "variants/v1",
+       "layout/grid",
+       "styles/v2",
+       "fdata/objects-map",
+       "tokens/numeric-input",
+       "render-wasm/v1",
+       "components/v2",
+       "fdata/shape-data-type"
+      ]
+     },
+     "permissions": {
+      "type": [
+       "kw",
+       "membership"
+      ],
+      "is-owner": true,
+      "is-admin": true,
+      "can-edit": true
+     },
+     "name": "Default",
+     "modified-at": [
+      "inst",
+      1797452617842
+     ],
+     "id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af1cae33"
+     ],
+     "created-at": [
+      "inst",
+      1797452617842
+     ],
+     "is-default": true
+    },
+    {
+     "features": {
+      "__tag": "~#set",
+      "val": [
+       "design-tokens/v1",
+       "variants/v1",
+       "layout/grid",
+       "fdata/objects-map",
+       "components/v2"
+      ]
+     },
+     "permissions": {
+      "type": [
+       "kw",
+       "membership"
+      ],
+      "is-owner": true,
+      "is-admin": true,
+      "can-edit": true
+     },
+     "name": "Oracle Team",
+     "modified-at": [
+      "inst",
+      1797452617930
+     ],
+     "id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af324631"
+     ],
+     "created-at": [
+      "inst",
+      1797452617930
+     ],
+     "is-default": false
+    }
+   ]
+  },
+  {
+   "command": "create-project",
+   "method": "POST",
+   "params": [
+    "^ ",
+    "~:team-id",
+    "~u69b11a1b-8289-80f2-8009-1b65af1cae33",
+    "~:name",
+    "Oracle Project"
+   ],
+   "status": 200,
+   "response": {
+    "id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af34b1ea"
+    ],
+    "team-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af1cae33"
+    ],
+    "created-at": [
+     "inst",
+     1797452617937
+    ],
+    "modified-at": [
+     "inst",
+     1797452617937
+    ],
+    "is-default": false,
+    "name": "Oracle Project",
+    "is-pinned": false
+   }
+  },
+  {
+   "command": "create-file",
+   "method": "POST",
+   "params": [
+    "^ ",
+    "~:name",
+    "Oracle file",
+    "~:project-id",
+    "~u69b11a1b-8289-80f2-8009-1b65af34b1ea",
+    "~:features",
+    [
+     "~#set",
+     [
+      "fdata/shape-data-type",
+      "fdata/path-data",
+      "styles/v2",
+      "layout/grid",
+      "components/v2",
+      "plugins/runtime",
+      "design-tokens/v1",
+      "tokens/numeric-input",
+      "variants/v1"
+     ]
+    ]
+   ],
+   "status": 200,
+   "response": {
+    "features": {
+     "__tag": "~#set",
+     "val": [
+      "fdata/path-data",
+      "plugins/runtime",
+      "design-tokens/v1",
+      "variants/v1",
+      "layout/grid",
+      "styles/v2",
+      "fdata/objects-map",
+      "tokens/numeric-input",
+      "render-wasm/v1",
+      "components/v2",
+      "fdata/shape-data-type"
+     ]
+    },
+    "team-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af1cae33"
+    ],
+    "has-media-trimmed": false,
+    "comment-thread-seqn": 0,
+    "name": "Oracle file",
+    "revn": 0,
+    "modified-at": [
+     "inst",
+     1797452617945
+    ],
+    "vern": 0,
+    "id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af3661aa"
+    ],
+    "is-shared": false,
+    "migrations": {
+     "__tag": "~#ordered-set",
+     "val": [
+      "legacy-2",
+      "legacy-3",
+      "legacy-5",
+      "legacy-6",
+      "legacy-7",
+      "legacy-8",
+      "legacy-9",
+      "legacy-10",
+      "legacy-11",
+      "legacy-12",
+      "legacy-13",
+      "legacy-14",
+      "legacy-16",
+      "legacy-17",
+      "legacy-18",
+      "legacy-19",
+      "legacy-25",
+      "legacy-26",
+      "legacy-27",
+      "legacy-28",
+      "legacy-29",
+      "legacy-31",
+      "legacy-32",
+      "legacy-33",
+      "legacy-34",
+      "legacy-36",
+      "legacy-37",
+      "legacy-38",
+      "legacy-39",
+      "legacy-40",
+      "legacy-41",
+      "legacy-42",
+      "legacy-43",
+      "legacy-44",
+      "legacy-45",
+      "legacy-46",
+      "legacy-47",
+      "legacy-48",
+      "legacy-49",
+      "legacy-50",
+      "legacy-51",
+      "legacy-52",
+      "legacy-53",
+      "legacy-54",
+      "legacy-55",
+      "legacy-56",
+      "legacy-57",
+      "legacy-59",
+      "legacy-62",
+      "legacy-65",
+      "legacy-66",
+      "legacy-67",
+      "0001-remove-tokens-from-groups",
+      "0002-normalize-bool-content-v2",
+      "0002-clean-shape-interactions",
+      "0003-fix-root-shape",
+      "0003-convert-path-content-v2",
+      "0005-deprecate-image-type",
+      "0006-fix-old-texts-fills",
+      "0008-fix-library-colors-v4",
+      "0009-clean-library-colors",
+      "0009-add-partial-text-touched-flags",
+      "0010-fix-swap-slots-pointing-non-existent-shapes",
+      "0011-fix-invalid-text-touched-flags",
+      "0012-fix-position-data",
+      "0013-fix-component-path",
+      "0013-clear-invalid-strokes-and-fills",
+      "0014-fix-tokens-lib-duplicate-ids",
+      "0014-clear-components-nil-objects",
+      "0015-fix-text-attrs-blank-strings",
+      "0015-clean-shadow-color",
+      "0016-copy-fills-from-position-data-to-text-node",
+      "0017-fix-layout-flex-dir",
+      "0018-remove-unneeded-objects-from-components",
+      "0019-fix-missing-swap-slots",
+      "0020-sync-component-id-with-near-main",
+      "0021-fix-shape-svg-attrs",
+      "0022-normalize-component-root-and-resync",
+      "0023-repair-token-themes-with-inexistent-sets",
+      "0024b-fix-stroke-cap-placement",
+      "0025-repair-empty-text-content",
+      "0026-fix-svg-raw-shapes-uuids"
+     ]
+    },
+    "version": 67,
+    "project-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af34b1ea"
+    ],
+    "created-at": [
+     "inst",
+     1797452617945
+    ],
+    "backend": "db",
+    "data": {
+     "pages": [
+      [
+       "uuid",
+       "69b11a1b-8289-80f2-8009-1b65af3661ab"
+      ]
+     ],
+     "pages-index": {
+      "69b11a1b-8289-80f2-8009-1b65af3661ab": {
+       "objects": {
+        "__tag": "~#penpot/objects-map/v2",
+        "val": {
+         "00000000-0000-0000-0000-000000000000": "[\"~#shape\",[\"^ \",\"~:y\",0,\"~:hide-fill-on-export\",false,\"~:transform\",[\"~#matrix\",[\"^ \",\"~:a\",1.0,\"~:b\",0.0,\"~:c\",0.0,\"~:d\",1.0,\"~:e\",0.0,\"~:f\",0.0]],\"~:rotation\",0,\"~:name\",\"Root Frame\",\"~:width\",0.01,\"~:type\",\"~:frame\",\"~:points\",[[\"~#point\",[\"^ \",\"~:x\",0.0,\"~:y\",0.0]],[\"^:\",[\"^ \",\"~:x\",0.01,\"~:y\",0.0]],[\"^:\",[\"^ \",\"~:x\",0.01,\"~:y\",0.01]],[\"^:\",[\"^ \",\"~:x\",0.0,\"~:y\",0.01]]],\"~:r2\",0,\"~:proportion-lock\",false,\"~:transform-inverse\",[\"^3\",[\"^ \",\"~:a\",1.0,\"~:b\",0.0,\"~:c\",0.0,\"~:d\",1.0,\"~:e\",0.0,\"~:f\",0.0]],\"~:r3\",0,\"~:r1\",0,\"~:id\",\"~u00000000-0000-0000-0000-000000000000\",\"~:parent-id\",\"~u00000000-0000-0000-0000-000000000000\",\"~:frame-id\",\"~u00000000-0000-0000-0000-000000000000\",\"~:strokes\",[],\"~:x\",0,\"~:proportion\",1.0,\"~:r4\",0,\"~:selrect\",[\"~#rect\",[\"^ \",\"~:x\",0,\"~:y\",0,\"^6\",0.01,\"~:height\",0.01,\"~:x1\",0,\"~:y1\",0,\"~:x2\",0.01,\"~:y2\",0.01]],\"~:fills\",[[\"^ \",\"~:fill-color\",\"#FFFFFF\",\"~:fill-opacity\",1]],\"~:flip-x\",null,\"^H\",0.01,\"~:flip-y\",null,\"~:shapes\",[]]]"
+        }
+       },
+       "id": [
+        "uuid",
+        "69b11a1b-8289-80f2-8009-1b65af3661ab"
+       ],
+       "name": "Page 1"
+      }
+     },
+     "id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af3661aa"
+     ],
+     "options": {
+      "components-v2": true,
+      "base-font-size": "16px"
+     }
+    }
+   }
+  },
+  {
+   "command": "get-file",
+   "method": "GET",
+   "params": {
+    "id": "69b11a1b-8289-80f2-8009-1b65af3661aa"
+   },
+   "status": 200,
+   "response": {
+    "features": {
+     "__tag": "~#set",
+     "val": [
+      "fdata/path-data",
+      "plugins/runtime",
+      "design-tokens/v1",
+      "variants/v1",
+      "layout/grid",
+      "styles/v2",
+      "fdata/objects-map",
+      "tokens/numeric-input",
+      "render-wasm/v1",
+      "components/v2",
+      "fdata/shape-data-type"
+     ]
+    },
+    "team-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af1cae33"
+    ],
+    "permissions": {
+     "type": [
+      "kw",
+      "membership"
+     ],
+     "is-owner": true,
+     "is-admin": true,
+     "can-edit": true,
+     "can-read": true,
+     "is-logged": true
+    },
+    "has-media-trimmed": false,
+    "comment-thread-seqn": 0,
+    "name": "Oracle file",
+    "revn": 0,
+    "modified-at": [
+     "inst",
+     1797452617945
+    ],
+    "vern": 0,
+    "id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af3661aa"
+    ],
+    "is-shared": false,
+    "migrations": {
+     "__tag": "~#ordered-set",
+     "val": [
+      "legacy-2",
+      "legacy-3",
+      "legacy-5",
+      "legacy-6",
+      "legacy-7",
+      "legacy-8",
+      "legacy-9",
+      "legacy-10",
+      "legacy-11",
+      "legacy-12",
+      "legacy-13",
+      "legacy-14",
+      "legacy-16",
+      "legacy-17",
+      "legacy-18",
+      "legacy-19",
+      "legacy-25",
+      "legacy-26",
+      "legacy-27",
+      "legacy-28",
+      "legacy-29",
+      "legacy-31",
+      "legacy-32",
+      "legacy-33",
+      "legacy-34",
+      "legacy-36",
+      "legacy-37",
+      "legacy-38",
+      "legacy-39",
+      "legacy-40",
+      "legacy-41",
+      "legacy-42",
+      "legacy-43",
+      "legacy-44",
+      "legacy-45",
+      "legacy-46",
+      "legacy-47",
+      "legacy-48",
+      "legacy-49",
+      "legacy-50",
+      "legacy-51",
+      "legacy-52",
+      "legacy-53",
+      "legacy-54",
+      "legacy-55",
+      "legacy-56",
+      "legacy-57",
+      "legacy-59",
+      "legacy-62",
+      "legacy-65",
+      "legacy-66",
+      "legacy-67",
+      "0001-remove-tokens-from-groups",
+      "0002-normalize-bool-content-v2",
+      "0002-clean-shape-interactions",
+      "0003-fix-root-shape",
+      "0003-convert-path-content-v2",
+      "0005-deprecate-image-type",
+      "0006-fix-old-texts-fills",
+      "0008-fix-library-colors-v4",
+      "0009-clean-library-colors",
+      "0009-add-partial-text-touched-flags",
+      "0010-fix-swap-slots-pointing-non-existent-shapes",
+      "0011-fix-invalid-text-touched-flags",
+      "0012-fix-position-data",
+      "0013-fix-component-path",
+      "0013-clear-invalid-strokes-and-fills",
+      "0014-fix-tokens-lib-duplicate-ids",
+      "0014-clear-components-nil-objects",
+      "0015-fix-text-attrs-blank-strings",
+      "0015-clean-shadow-color",
+      "0016-copy-fills-from-position-data-to-text-node",
+      "0017-fix-layout-flex-dir",
+      "0018-remove-unneeded-objects-from-components",
+      "0019-fix-missing-swap-slots",
+      "0020-sync-component-id-with-near-main",
+      "0021-fix-shape-svg-attrs",
+      "0022-normalize-component-root-and-resync",
+      "0023-repair-token-themes-with-inexistent-sets",
+      "0024b-fix-stroke-cap-placement",
+      "0025-repair-empty-text-content",
+      "0026-fix-svg-raw-shapes-uuids"
+     ]
+    },
+    "version": 67,
+    "project-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af34b1ea"
+    ],
+    "created-at": [
+     "inst",
+     1797452617945
+    ],
+    "backend": "db",
+    "data": {
+     "pages": [
+      [
+       "uuid",
+       "69b11a1b-8289-80f2-8009-1b65af3661ab"
+      ]
+     ],
+     "pages-index": {
+      "69b11a1b-8289-80f2-8009-1b65af3661ab": {
+       "objects": {
+        "00000000-0000-0000-0000-000000000000": {
+         "__tag": "~#shape",
+         "val": {
+          "y": 0,
+          "hide-fill-on-export": false,
+          "transform": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "rotation": 0,
+          "name": "Root Frame",
+          "width": 0.01,
+          "type": [
+           "kw",
+           "frame"
+          ],
+          "points": [
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.0,
+             "y": 0.0
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.01,
+             "y": 0.0
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.01,
+             "y": 0.01
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.0,
+             "y": 0.01
+            }
+           }
+          ],
+          "r2": 0,
+          "proportion-lock": false,
+          "transform-inverse": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "r3": 0,
+          "r1": 0,
+          "id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "parent-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "frame-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "strokes": [],
+          "x": 0,
+          "proportion": 1.0,
+          "r4": 0,
+          "selrect": {
+           "__tag": "~#rect",
+           "val": {
+            "x": 0,
+            "y": 0,
+            "width": 0.01,
+            "height": 0.01,
+            "x1": 0,
+            "y1": 0,
+            "x2": 0.01,
+            "y2": 0.01
+           }
+          },
+          "fills": [
+           {
+            "fill-color": "#FFFFFF",
+            "fill-opacity": 1
+           }
+          ],
+          "flip-x": null,
+          "height": 0.01,
+          "flip-y": null,
+          "shapes": []
+         }
+        }
+       },
+       "id": [
+        "uuid",
+        "69b11a1b-8289-80f2-8009-1b65af3661ab"
+       ],
+       "name": "Page 1"
+      }
+     },
+     "id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af3661aa"
+     ],
+     "options": {
+      "components-v2": true,
+      "base-font-size": "16px"
+     }
+    }
+   }
+  },
+  {
+   "command": "update-file",
+   "method": "POST",
+   "params": [
+    "^ ",
+    "~:id",
+    "~u69b11a1b-8289-80f2-8009-1b65af3661aa",
+    "~:revn",
+    0,
+    "~:vern",
+    0,
+    "~:session-id",
+    "~u4e0353b3-ed64-46bd-9718-a8120c03aac5",
+    "~:changes",
+    [
+     [
+      "^ ",
+      "~:type",
+      "~:add-obj",
+      "~:id",
+      "~u0fb97010-ab00-4142-81f4-db811872204a",
+      "~:page-id",
+      "~u69b11a1b-8289-80f2-8009-1b65af3661ab",
+      "~:frame-id",
+      "~u00000000-0000-0000-0000-000000000000",
+      "~:parent-id",
+      "~u00000000-0000-0000-0000-000000000000",
+      "~:obj",
+      [
+       "^ ",
+       "~:id",
+       "~u0fb97010-ab00-4142-81f4-db811872204a",
+       "~:type",
+       "~:rect",
+       "~:name",
+       "Oracle Rect",
+       "~:x",
+       10,
+       "~:y",
+       20,
+       "~:width",
+       100,
+       "~:height",
+       50,
+       "~:rotation",
+       0,
+       "~:selrect",
+       [
+        "^ ",
+        "~:x",
+        10,
+        "~:y",
+        20,
+        "~:width",
+        100,
+        "~:height",
+        50,
+        "~:x1",
+        10,
+        "~:y1",
+        20,
+        "~:x2",
+        110,
+        "~:y2",
+        70
+       ],
+       "~:points",
+       [
+        [
+         "^ ",
+         "~:x",
+         10,
+         "~:y",
+         20
+        ],
+        [
+         "^ ",
+         "~:x",
+         110,
+         "~:y",
+         20
+        ],
+        [
+         "^ ",
+         "~:x",
+         110,
+         "~:y",
+         70
+        ],
+        [
+         "^ ",
+         "~:x",
+         10,
+         "~:y",
+         70
+        ]
+       ],
+       "~:transform",
+       [
+        "^ ",
+        "~:a",
+        1,
+        "~:b",
+        0,
+        "~:c",
+        0,
+        "~:d",
+        1,
+        "~:e",
+        0,
+        "~:f",
+        0
+       ],
+       "~:transform-inverse",
+       [
+        "^ ",
+        "~:a",
+        1,
+        "~:b",
+        0,
+        "~:c",
+        0,
+        "~:d",
+        1,
+        "~:e",
+        0,
+        "~:f",
+        0
+       ],
+       "~:frame-id",
+       "~u00000000-0000-0000-0000-000000000000",
+       "~:parent-id",
+       "~u00000000-0000-0000-0000-000000000000",
+       "~:shapes",
+       [],
+       "~:proportion",
+       1,
+       "~:proportion-lock",
+       false,
+       "~:r1",
+       0,
+       "~:r2",
+       0,
+       "~:r3",
+       0,
+       "~:r4",
+       0,
+       "~:fills",
+       [
+        [
+         "^ ",
+         "~:fill-color",
+         "#FF0000",
+         "~:fill-opacity",
+         1
+        ]
+       ],
+       "~:strokes",
+       [],
+       "~:hide-in-viewer",
+       false,
+       "~:grow-type",
+       "~:fixed"
+      ]
+     ]
+    ]
+   ],
+   "status": 200,
+   "response": {
+    "revn": 0,
+    "lagged": [
+     {
+      "id": [
+       "uuid",
+       "69b11a1b-8289-80f2-8009-1b65af3fcef9"
+      ],
+      "revn": 1,
+      "file-id": [
+       "uuid",
+       "69b11a1b-8289-80f2-8009-1b65af3661aa"
+      ],
+      "session-id": [
+       "uuid",
+       "4e0353b3-ed64-46bd-9718-a8120c03aac5"
+      ],
+      "changes": [
+       {
+        "type": [
+         "kw",
+         "add-obj"
+        ],
+        "id": [
+         "uuid",
+         "0fb97010-ab00-4142-81f4-db811872204a"
+        ],
+        "page-id": [
+         "uuid",
+         "69b11a1b-8289-80f2-8009-1b65af3661ab"
+        ],
+        "frame-id": [
+         "uuid",
+         "00000000-0000-0000-0000-000000000000"
+        ],
+        "parent-id": [
+         "uuid",
+         "00000000-0000-0000-0000-000000000000"
+        ],
+        "obj": {
+         "__tag": "~#shape",
+         "val": {
+          "y": 20,
+          "transform": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "rotation": 0,
+          "grow-type": [
+           "kw",
+           "fixed"
+          ],
+          "hide-in-viewer": false,
+          "name": "Oracle Rect",
+          "width": 100,
+          "type": [
+           "kw",
+           "rect"
+          ],
+          "points": [
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 10,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 110,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 110,
+             "y": 70
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 10,
+             "y": 70
+            }
+           }
+          ],
+          "r2": 0,
+          "proportion-lock": false,
+          "transform-inverse": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "r3": 0,
+          "r1": 0,
+          "id": [
+           "uuid",
+           "0fb97010-ab00-4142-81f4-db811872204a"
+          ],
+          "parent-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "frame-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "strokes": [],
+          "x": 10,
+          "proportion": 1,
+          "r4": 0,
+          "selrect": {
+           "__tag": "~#rect",
+           "val": {
+            "x": 10,
+            "y": 20,
+            "width": 100,
+            "height": 50,
+            "x1": 10,
+            "y1": 20,
+            "x2": 110,
+            "y2": 70
+           }
+          },
+          "fills": [
+           {
+            "fill-color": "#FF0000",
+            "fill-opacity": 1
+           }
+          ],
+          "flip-x": null,
+          "height": 50,
+          "flip-y": null,
+          "shapes": []
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "command": "update-file",
+   "method": "POST",
+   "params": [
+    "^ ",
+    "~:id",
+    "~u69b11a1b-8289-80f2-8009-1b65af3661aa",
+    "~:revn",
+    99,
+    "~:vern",
+    0,
+    "~:session-id",
+    "~u4e0353b3-ed64-46bd-9718-a8120c03aac5",
+    "~:changes",
+    []
+   ],
+   "status": 400,
+   "response": {
+    "type": [
+     "kw",
+     "validation"
+    ],
+    "code": [
+     "kw",
+     "revn-conflict"
+    ],
+    "hint": "The incoming revision number is greater that stored version.",
+    "context": {
+     "incoming-revn": 99,
+     "stored-revn": 1
+    }
+   }
+  },
+  {
+   "command": "update-file",
+   "method": "POST",
+   "params": [
+    "^ ",
+    "~:id",
+    "~u69b11a1b-8289-80f2-8009-1b65af3661aa",
+    "~:revn",
+    1,
+    "~:vern",
+    5,
+    "~:session-id",
+    "~u4e0353b3-ed64-46bd-9718-a8120c03aac5",
+    "~:changes",
+    []
+   ],
+   "status": 409,
+   "response": {
+    "type": [
+     "kw",
+     "validation"
+    ],
+    "code": [
+     "kw",
+     "vern-conflict"
+    ],
+    "hint": "A different version has been restored for the file.",
+    "context": {
+     "incoming-revn": 1,
+     "stored-revn": 1
+    }
+   }
+  },
+  {
+   "command": "get-file",
+   "method": "GET",
+   "params": {
+    "id": "69b11a1b-8289-80f2-8009-1b65af3661aa"
+   },
+   "status": 200,
+   "response": {
+    "features": {
+     "__tag": "~#set",
+     "val": [
+      "fdata/path-data",
+      "plugins/runtime",
+      "design-tokens/v1",
+      "variants/v1",
+      "layout/grid",
+      "styles/v2",
+      "fdata/objects-map",
+      "tokens/numeric-input",
+      "render-wasm/v1",
+      "components/v2",
+      "fdata/shape-data-type"
+     ]
+    },
+    "team-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af1cae33"
+    ],
+    "permissions": {
+     "type": [
+      "kw",
+      "membership"
+     ],
+     "is-owner": true,
+     "is-admin": true,
+     "can-edit": true,
+     "can-read": true,
+     "is-logged": true
+    },
+    "has-media-trimmed": false,
+    "comment-thread-seqn": 0,
+    "name": "Oracle file",
+    "revn": 1,
+    "modified-at": [
+     "inst",
+     1797452617982
+    ],
+    "vern": 0,
+    "id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af3661aa"
+    ],
+    "is-shared": false,
+    "migrations": {
+     "__tag": "~#ordered-set",
+     "val": [
+      "legacy-2",
+      "legacy-3",
+      "legacy-5",
+      "legacy-6",
+      "legacy-7",
+      "legacy-8",
+      "legacy-9",
+      "legacy-10",
+      "legacy-11",
+      "legacy-12",
+      "legacy-13",
+      "legacy-14",
+      "legacy-16",
+      "legacy-17",
+      "legacy-18",
+      "legacy-19",
+      "legacy-25",
+      "legacy-26",
+      "legacy-27",
+      "legacy-28",
+      "legacy-29",
+      "legacy-31",
+      "legacy-32",
+      "legacy-33",
+      "legacy-34",
+      "legacy-36",
+      "legacy-37",
+      "legacy-38",
+      "legacy-39",
+      "legacy-40",
+      "legacy-41",
+      "legacy-42",
+      "legacy-43",
+      "legacy-44",
+      "legacy-45",
+      "legacy-46",
+      "legacy-47",
+      "legacy-48",
+      "legacy-49",
+      "legacy-50",
+      "legacy-51",
+      "legacy-52",
+      "legacy-53",
+      "legacy-54",
+      "legacy-55",
+      "legacy-56",
+      "legacy-57",
+      "legacy-59",
+      "legacy-62",
+      "legacy-65",
+      "legacy-66",
+      "legacy-67",
+      "0001-remove-tokens-from-groups",
+      "0002-normalize-bool-content-v2",
+      "0002-clean-shape-interactions",
+      "0003-fix-root-shape",
+      "0003-convert-path-content-v2",
+      "0005-deprecate-image-type",
+      "0006-fix-old-texts-fills",
+      "0008-fix-library-colors-v4",
+      "0009-clean-library-colors",
+      "0009-add-partial-text-touched-flags",
+      "0010-fix-swap-slots-pointing-non-existent-shapes",
+      "0011-fix-invalid-text-touched-flags",
+      "0012-fix-position-data",
+      "0013-fix-component-path",
+      "0013-clear-invalid-strokes-and-fills",
+      "0014-fix-tokens-lib-duplicate-ids",
+      "0014-clear-components-nil-objects",
+      "0015-fix-text-attrs-blank-strings",
+      "0015-clean-shadow-color",
+      "0016-copy-fills-from-position-data-to-text-node",
+      "0017-fix-layout-flex-dir",
+      "0018-remove-unneeded-objects-from-components",
+      "0019-fix-missing-swap-slots",
+      "0020-sync-component-id-with-near-main",
+      "0021-fix-shape-svg-attrs",
+      "0022-normalize-component-root-and-resync",
+      "0023-repair-token-themes-with-inexistent-sets",
+      "0024b-fix-stroke-cap-placement",
+      "0025-repair-empty-text-content",
+      "0026-fix-svg-raw-shapes-uuids"
+     ]
+    },
+    "version": 67,
+    "project-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af34b1ea"
+    ],
+    "created-at": [
+     "inst",
+     1797452617945
+    ],
+    "backend": "db",
+    "data": {
+     "pages": [
+      [
+       "uuid",
+       "69b11a1b-8289-80f2-8009-1b65af3661ab"
+      ]
+     ],
+     "pages-index": {
+      "69b11a1b-8289-80f2-8009-1b65af3661ab": {
+       "objects": {
+        "00000000-0000-0000-0000-000000000000": {
+         "__tag": "~#shape",
+         "val": {
+          "y": 0,
+          "hide-fill-on-export": false,
+          "transform": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "rotation": 0,
+          "name": "Root Frame",
+          "width": 0.01,
+          "type": [
+           "kw",
+           "frame"
+          ],
+          "points": [
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.0,
+             "y": 0.0
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.01,
+             "y": 0.0
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.01,
+             "y": 0.01
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.0,
+             "y": 0.01
+            }
+           }
+          ],
+          "r2": 0,
+          "proportion-lock": false,
+          "transform-inverse": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "r3": 0,
+          "r1": 0,
+          "id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "parent-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "frame-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "strokes": [],
+          "x": 0,
+          "proportion": 1.0,
+          "r4": 0,
+          "selrect": {
+           "__tag": "~#rect",
+           "val": {
+            "x": 0,
+            "y": 0,
+            "width": 0.01,
+            "height": 0.01,
+            "x1": 0,
+            "y1": 0,
+            "x2": 0.01,
+            "y2": 0.01
+           }
+          },
+          "fills": [
+           {
+            "fill-color": "#FFFFFF",
+            "fill-opacity": 1
+           }
+          ],
+          "flip-x": null,
+          "height": 0.01,
+          "flip-y": null,
+          "shapes": [
+           [
+            "uuid",
+            "0fb97010-ab00-4142-81f4-db811872204a"
+           ]
+          ]
+         }
+        },
+        "0fb97010-ab00-4142-81f4-db811872204a": {
+         "__tag": "~#shape",
+         "val": {
+          "y": 20,
+          "transform": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "rotation": 0,
+          "grow-type": [
+           "kw",
+           "fixed"
+          ],
+          "hide-in-viewer": false,
+          "name": "Oracle Rect",
+          "width": 100,
+          "type": [
+           "kw",
+           "rect"
+          ],
+          "points": [
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 10,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 110,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 110,
+             "y": 70
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 10,
+             "y": 70
+            }
+           }
+          ],
+          "r2": 0,
+          "proportion-lock": false,
+          "transform-inverse": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "r3": 0,
+          "r1": 0,
+          "id": [
+           "uuid",
+           "0fb97010-ab00-4142-81f4-db811872204a"
+          ],
+          "parent-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "frame-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "strokes": [],
+          "x": 10,
+          "proportion": 1,
+          "r4": 0,
+          "selrect": {
+           "__tag": "~#rect",
+           "val": {
+            "x": 10,
+            "y": 20,
+            "width": 100,
+            "height": 50,
+            "x1": 10,
+            "y1": 20,
+            "x2": 110,
+            "y2": 70
+           }
+          },
+          "fills": [
+           {
+            "fill-color": "#FF0000",
+            "fill-opacity": 1
+           }
+          ],
+          "flip-x": null,
+          "height": 50,
+          "flip-y": null,
+          "shapes": []
+         }
+        }
+       },
+       "id": [
+        "uuid",
+        "69b11a1b-8289-80f2-8009-1b65af3661ab"
+       ],
+       "name": "Page 1"
+      }
+     },
+     "id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af3661aa"
+     ],
+     "options": {
+      "components-v2": true,
+      "base-font-size": "16px"
+     }
+    }
+   }
+  },
+  {
+   "command": "update-file",
+   "method": "POST",
+   "params": [
+    "^ ",
+    "~:id",
+    "~u69b11a1b-8289-80f2-8009-1b65af3661aa",
+    "~:revn",
+    1,
+    "~:vern",
+    0,
+    "~:session-id",
+    "~u4e0353b3-ed64-46bd-9718-a8120c03aac5",
+    "~:changes",
+    [
+     [
+      "^ ",
+      "~:type",
+      "~:set-tokens-lib",
+      "~:tokens-lib",
+      [
+       "~#penpot/tokens-lib",
+       [
+        "^ ",
+        "~:sets",
+        [
+         "~#ordered-map",
+         [
+          [
+           "S-Set 1",
+           [
+            "~#penpot/token-set",
+            [
+             "^ ",
+             "~:id",
+             "~u6f67aeff-1ed2-4266-8517-d0e0f4c2f802",
+             "~:name",
+             "Set 1",
+             "~:description",
+             "",
+             "~:tokens",
+             [
+              "~#ordered-map",
+              []
+             ]
+            ]
+           ]
+          ]
+         ]
+        ],
+        "~:themes",
+        [
+         "~#ordered-map",
+         [
+          [
+           "",
+           [
+            "~#ordered-map",
+            [
+             [
+              "__PENPOT__HIDDEN__TOKEN__THEME__",
+              [
+               "~#penpot/token-theme",
+               [
+                "^ ",
+                "~:id",
+                "~u00000000-0000-0000-0000-000000000000",
+                "~:name",
+                "__PENPOT__HIDDEN__TOKEN__THEME__",
+                "~:group",
+                "",
+                "~:description",
+                "",
+                "~:is-source",
+                false,
+                "~:external-id",
+                "",
+                "~:modified-at",
+                "~m1797450000000",
+                "~:sets",
+                [
+                 "~#set",
+                 []
+                ]
+               ]
+              ]
+             ]
+            ]
+           ]
+          ]
+         ]
+        ],
+        "~:active-themes",
+        [
+         "~#set",
+         []
+        ]
+       ]
+      ]
+     ]
+    ]
+   ],
+   "status": 200,
+   "response": {
+    "revn": 1,
+    "lagged": [
+     {
+      "id": [
+       "uuid",
+       "69b11a1b-8289-80f2-8009-1b65af4877c1"
+      ],
+      "revn": 2,
+      "file-id": [
+       "uuid",
+       "69b11a1b-8289-80f2-8009-1b65af3661aa"
+      ],
+      "session-id": [
+       "uuid",
+       "4e0353b3-ed64-46bd-9718-a8120c03aac5"
+      ],
+      "changes": [
+       {
+        "type": [
+         "kw",
+         "set-tokens-lib"
+        ],
+        "tokens-lib": {
+         "__tag": "~#penpot/tokens-lib",
+         "val": {
+          "sets": {
+           "__tag": "~#ordered-map",
+           "val": [
+            [
+             "S-Set 1",
+             {
+              "__tag": "~#penpot/token-set",
+              "val": {
+               "id": [
+                "uuid",
+                "6f67aeff-1ed2-4266-8517-d0e0f4c2f802"
+               ],
+               "name": "Set 1",
+               "description": "",
+               "modified-at": [
+                "inst",
+                1797452618012
+               ],
+               "tokens": {
+                "__tag": "~#ordered-map",
+                "val": []
+               }
+              }
+             }
+            ]
+           ]
+          },
+          "themes": {
+           "__tag": "~#ordered-map",
+           "val": [
+            [
+             "",
+             {
+              "__tag": "~#ordered-map",
+              "val": [
+               [
+                "__PENPOT__HIDDEN__TOKEN__THEME__",
+                {
+                 "__tag": "~#penpot/token-theme",
+                 "val": {
+                  "id": [
+                   "uuid",
+                   "00000000-0000-0000-0000-000000000000"
+                  ],
+                  "name": "__PENPOT__HIDDEN__TOKEN__THEME__",
+                  "group": "",
+                  "description": "",
+                  "is-source": false,
+                  "external-id": "",
+                  "modified-at": [
+                   "inst",
+                   1797450000000
+                  ],
+                  "sets": {
+                   "__tag": "~#set",
+                   "val": []
+                  }
+                 }
+                }
+               ]
+              ]
+             }
+            ]
+           ]
+          },
+          "active-themes": {
+           "__tag": "~#set",
+           "val": []
+          }
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "command": "get-file",
+   "method": "GET",
+   "params": {
+    "id": "69b11a1b-8289-80f2-8009-1b65af3661aa"
+   },
+   "status": 200,
+   "response": {
+    "features": {
+     "__tag": "~#set",
+     "val": [
+      "fdata/path-data",
+      "plugins/runtime",
+      "design-tokens/v1",
+      "variants/v1",
+      "layout/grid",
+      "styles/v2",
+      "fdata/objects-map",
+      "tokens/numeric-input",
+      "render-wasm/v1",
+      "components/v2",
+      "fdata/shape-data-type"
+     ]
+    },
+    "team-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af1cae33"
+    ],
+    "permissions": {
+     "type": [
+      "kw",
+      "membership"
+     ],
+     "is-owner": true,
+     "is-admin": true,
+     "can-edit": true,
+     "can-read": true,
+     "is-logged": true
+    },
+    "has-media-trimmed": false,
+    "comment-thread-seqn": 0,
+    "name": "Oracle file",
+    "revn": 2,
+    "modified-at": [
+     "inst",
+     1797452618017
+    ],
+    "vern": 0,
+    "id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af3661aa"
+    ],
+    "is-shared": false,
+    "migrations": {
+     "__tag": "~#ordered-set",
+     "val": [
+      "legacy-2",
+      "legacy-3",
+      "legacy-5",
+      "legacy-6",
+      "legacy-7",
+      "legacy-8",
+      "legacy-9",
+      "legacy-10",
+      "legacy-11",
+      "legacy-12",
+      "legacy-13",
+      "legacy-14",
+      "legacy-16",
+      "legacy-17",
+      "legacy-18",
+      "legacy-19",
+      "legacy-25",
+      "legacy-26",
+      "legacy-27",
+      "legacy-28",
+      "legacy-29",
+      "legacy-31",
+      "legacy-32",
+      "legacy-33",
+      "legacy-34",
+      "legacy-36",
+      "legacy-37",
+      "legacy-38",
+      "legacy-39",
+      "legacy-40",
+      "legacy-41",
+      "legacy-42",
+      "legacy-43",
+      "legacy-44",
+      "legacy-45",
+      "legacy-46",
+      "legacy-47",
+      "legacy-48",
+      "legacy-49",
+      "legacy-50",
+      "legacy-51",
+      "legacy-52",
+      "legacy-53",
+      "legacy-54",
+      "legacy-55",
+      "legacy-56",
+      "legacy-57",
+      "legacy-59",
+      "legacy-62",
+      "legacy-65",
+      "legacy-66",
+      "legacy-67",
+      "0001-remove-tokens-from-groups",
+      "0002-normalize-bool-content-v2",
+      "0002-clean-shape-interactions",
+      "0003-fix-root-shape",
+      "0003-convert-path-content-v2",
+      "0005-deprecate-image-type",
+      "0006-fix-old-texts-fills",
+      "0008-fix-library-colors-v4",
+      "0009-clean-library-colors",
+      "0009-add-partial-text-touched-flags",
+      "0010-fix-swap-slots-pointing-non-existent-shapes",
+      "0011-fix-invalid-text-touched-flags",
+      "0012-fix-position-data",
+      "0013-fix-component-path",
+      "0013-clear-invalid-strokes-and-fills",
+      "0014-fix-tokens-lib-duplicate-ids",
+      "0014-clear-components-nil-objects",
+      "0015-fix-text-attrs-blank-strings",
+      "0015-clean-shadow-color",
+      "0016-copy-fills-from-position-data-to-text-node",
+      "0017-fix-layout-flex-dir",
+      "0018-remove-unneeded-objects-from-components",
+      "0019-fix-missing-swap-slots",
+      "0020-sync-component-id-with-near-main",
+      "0021-fix-shape-svg-attrs",
+      "0022-normalize-component-root-and-resync",
+      "0023-repair-token-themes-with-inexistent-sets",
+      "0024b-fix-stroke-cap-placement",
+      "0025-repair-empty-text-content",
+      "0026-fix-svg-raw-shapes-uuids"
+     ]
+    },
+    "version": 67,
+    "project-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af34b1ea"
+    ],
+    "created-at": [
+     "inst",
+     1797452617945
+    ],
+    "backend": "db",
+    "data": {
+     "pages": [
+      [
+       "uuid",
+       "69b11a1b-8289-80f2-8009-1b65af3661ab"
+      ]
+     ],
+     "pages-index": {
+      "69b11a1b-8289-80f2-8009-1b65af3661ab": {
+       "objects": {
+        "00000000-0000-0000-0000-000000000000": {
+         "__tag": "~#shape",
+         "val": {
+          "y": 0,
+          "hide-fill-on-export": false,
+          "transform": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "rotation": 0,
+          "name": "Root Frame",
+          "width": 0.01,
+          "type": [
+           "kw",
+           "frame"
+          ],
+          "points": [
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.0,
+             "y": 0.0
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.01,
+             "y": 0.0
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.01,
+             "y": 0.01
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.0,
+             "y": 0.01
+            }
+           }
+          ],
+          "r2": 0,
+          "proportion-lock": false,
+          "transform-inverse": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "r3": 0,
+          "r1": 0,
+          "id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "parent-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "frame-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "strokes": [],
+          "x": 0,
+          "proportion": 1.0,
+          "r4": 0,
+          "selrect": {
+           "__tag": "~#rect",
+           "val": {
+            "x": 0,
+            "y": 0,
+            "width": 0.01,
+            "height": 0.01,
+            "x1": 0,
+            "y1": 0,
+            "x2": 0.01,
+            "y2": 0.01
+           }
+          },
+          "fills": [
+           {
+            "fill-color": "#FFFFFF",
+            "fill-opacity": 1
+           }
+          ],
+          "flip-x": null,
+          "height": 0.01,
+          "flip-y": null,
+          "shapes": [
+           [
+            "uuid",
+            "0fb97010-ab00-4142-81f4-db811872204a"
+           ]
+          ]
+         }
+        },
+        "0fb97010-ab00-4142-81f4-db811872204a": {
+         "__tag": "~#shape",
+         "val": {
+          "y": 20,
+          "transform": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "rotation": 0,
+          "grow-type": [
+           "kw",
+           "fixed"
+          ],
+          "hide-in-viewer": false,
+          "name": "Oracle Rect",
+          "width": 100,
+          "type": [
+           "kw",
+           "rect"
+          ],
+          "points": [
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 10,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 110,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 110,
+             "y": 70
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 10,
+             "y": 70
+            }
+           }
+          ],
+          "r2": 0,
+          "proportion-lock": false,
+          "transform-inverse": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "r3": 0,
+          "r1": 0,
+          "id": [
+           "uuid",
+           "0fb97010-ab00-4142-81f4-db811872204a"
+          ],
+          "parent-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "frame-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "strokes": [],
+          "x": 10,
+          "proportion": 1,
+          "r4": 0,
+          "selrect": {
+           "__tag": "~#rect",
+           "val": {
+            "x": 10,
+            "y": 20,
+            "width": 100,
+            "height": 50,
+            "x1": 10,
+            "y1": 20,
+            "x2": 110,
+            "y2": 70
+           }
+          },
+          "fills": [
+           {
+            "fill-color": "#FF0000",
+            "fill-opacity": 1
+           }
+          ],
+          "flip-x": null,
+          "height": 50,
+          "flip-y": null,
+          "shapes": []
+         }
+        }
+       },
+       "id": [
+        "uuid",
+        "69b11a1b-8289-80f2-8009-1b65af3661ab"
+       ],
+       "name": "Page 1"
+      }
+     },
+     "id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af3661aa"
+     ],
+     "options": {
+      "components-v2": true,
+      "base-font-size": "16px"
+     },
+     "tokens-lib": {
+      "__tag": "~#penpot/tokens-lib",
+      "val": {
+       "sets": {
+        "__tag": "~#ordered-map",
+        "val": [
+         [
+          "S-Set 1",
+          {
+           "__tag": "~#penpot/token-set",
+           "val": {
+            "id": [
+             "uuid",
+             "6f67aeff-1ed2-4266-8517-d0e0f4c2f802"
+            ],
+            "name": "Set 1",
+            "description": "",
+            "modified-at": [
+             "inst",
+             1797452618012
+            ],
+            "tokens": {
+             "__tag": "~#ordered-map",
+             "val": []
+            }
+           }
+          }
+         ]
+        ]
+       },
+       "themes": {
+        "__tag": "~#ordered-map",
+        "val": [
+         [
+          "",
+          {
+           "__tag": "~#ordered-map",
+           "val": [
+            [
+             "__PENPOT__HIDDEN__TOKEN__THEME__",
+             {
+              "__tag": "~#penpot/token-theme",
+              "val": {
+               "id": [
+                "uuid",
+                "00000000-0000-0000-0000-000000000000"
+               ],
+               "name": "__PENPOT__HIDDEN__TOKEN__THEME__",
+               "group": "",
+               "description": "",
+               "is-source": false,
+               "external-id": "",
+               "modified-at": [
+                "inst",
+                1797450000000
+               ],
+               "sets": {
+                "__tag": "~#set",
+                "val": []
+               }
+              }
+             }
+            ]
+           ]
+          }
+         ]
+        ]
+       },
+       "active-themes": {
+        "__tag": "~#set",
+        "val": []
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "command": "update-file",
+   "method": "POST",
+   "params": [
+    "^ ",
+    "~:id",
+    "~u69b11a1b-8289-80f2-8009-1b65af3661aa",
+    "~:revn",
+    2,
+    "~:vern",
+    0,
+    "~:session-id",
+    "~u4e0353b3-ed64-46bd-9718-a8120c03aac5",
+    "~:changes",
+    [
+     [
+      "^ ",
+      "~:type",
+      "~:set-token",
+      "~:set-id",
+      "~u6f67aeff-1ed2-4266-8517-d0e0f4c2f802",
+      "~:token-id",
+      "~u9254f7ef-0322-4714-8cd0-cf3b9f72ac26",
+      "~:attrs",
+      [
+       "^ ",
+       "~:id",
+       "~u9254f7ef-0322-4714-8cd0-cf3b9f72ac26",
+       "~:name",
+       "brand",
+       "~:type",
+       "~:color",
+       "~:value",
+       "#3366FF",
+       "~:description",
+       ""
+      ]
+     ]
+    ]
+   ],
+   "status": 200,
+   "response": {
+    "revn": 2,
+    "lagged": [
+     {
+      "id": [
+       "uuid",
+       "69b11a1b-8289-80f2-8009-1b65af4cbabd"
+      ],
+      "revn": 3,
+      "file-id": [
+       "uuid",
+       "69b11a1b-8289-80f2-8009-1b65af3661aa"
+      ],
+      "session-id": [
+       "uuid",
+       "4e0353b3-ed64-46bd-9718-a8120c03aac5"
+      ],
+      "changes": [
+       {
+        "type": [
+         "kw",
+         "set-token"
+        ],
+        "set-id": [
+         "uuid",
+         "6f67aeff-1ed2-4266-8517-d0e0f4c2f802"
+        ],
+        "token-id": [
+         "uuid",
+         "9254f7ef-0322-4714-8cd0-cf3b9f72ac26"
+        ],
+        "attrs": {
+         "id": [
+          "uuid",
+          "9254f7ef-0322-4714-8cd0-cf3b9f72ac26"
+         ],
+         "name": "brand",
+         "type": [
+          "kw",
+          "color"
+         ],
+         "value": "#3366FF",
+         "description": ""
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "command": "get-file",
+   "method": "GET",
+   "params": {
+    "id": "69b11a1b-8289-80f2-8009-1b65af3661aa"
+   },
+   "status": 200,
+   "response": {
+    "features": {
+     "__tag": "~#set",
+     "val": [
+      "fdata/path-data",
+      "plugins/runtime",
+      "design-tokens/v1",
+      "variants/v1",
+      "layout/grid",
+      "styles/v2",
+      "fdata/objects-map",
+      "tokens/numeric-input",
+      "render-wasm/v1",
+      "components/v2",
+      "fdata/shape-data-type"
+     ]
+    },
+    "team-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af1cae33"
+    ],
+    "permissions": {
+     "type": [
+      "kw",
+      "membership"
+     ],
+     "is-owner": true,
+     "is-admin": true,
+     "can-edit": true,
+     "can-read": true,
+     "is-logged": true
+    },
+    "has-media-trimmed": false,
+    "comment-thread-seqn": 0,
+    "name": "Oracle file",
+    "revn": 3,
+    "modified-at": [
+     "inst",
+     1797452618034
+    ],
+    "vern": 0,
+    "id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af3661aa"
+    ],
+    "is-shared": false,
+    "migrations": {
+     "__tag": "~#ordered-set",
+     "val": [
+      "legacy-2",
+      "legacy-3",
+      "legacy-5",
+      "legacy-6",
+      "legacy-7",
+      "legacy-8",
+      "legacy-9",
+      "legacy-10",
+      "legacy-11",
+      "legacy-12",
+      "legacy-13",
+      "legacy-14",
+      "legacy-16",
+      "legacy-17",
+      "legacy-18",
+      "legacy-19",
+      "legacy-25",
+      "legacy-26",
+      "legacy-27",
+      "legacy-28",
+      "legacy-29",
+      "legacy-31",
+      "legacy-32",
+      "legacy-33",
+      "legacy-34",
+      "legacy-36",
+      "legacy-37",
+      "legacy-38",
+      "legacy-39",
+      "legacy-40",
+      "legacy-41",
+      "legacy-42",
+      "legacy-43",
+      "legacy-44",
+      "legacy-45",
+      "legacy-46",
+      "legacy-47",
+      "legacy-48",
+      "legacy-49",
+      "legacy-50",
+      "legacy-51",
+      "legacy-52",
+      "legacy-53",
+      "legacy-54",
+      "legacy-55",
+      "legacy-56",
+      "legacy-57",
+      "legacy-59",
+      "legacy-62",
+      "legacy-65",
+      "legacy-66",
+      "legacy-67",
+      "0001-remove-tokens-from-groups",
+      "0002-normalize-bool-content-v2",
+      "0002-clean-shape-interactions",
+      "0003-fix-root-shape",
+      "0003-convert-path-content-v2",
+      "0005-deprecate-image-type",
+      "0006-fix-old-texts-fills",
+      "0008-fix-library-colors-v4",
+      "0009-clean-library-colors",
+      "0009-add-partial-text-touched-flags",
+      "0010-fix-swap-slots-pointing-non-existent-shapes",
+      "0011-fix-invalid-text-touched-flags",
+      "0012-fix-position-data",
+      "0013-fix-component-path",
+      "0013-clear-invalid-strokes-and-fills",
+      "0014-fix-tokens-lib-duplicate-ids",
+      "0014-clear-components-nil-objects",
+      "0015-fix-text-attrs-blank-strings",
+      "0015-clean-shadow-color",
+      "0016-copy-fills-from-position-data-to-text-node",
+      "0017-fix-layout-flex-dir",
+      "0018-remove-unneeded-objects-from-components",
+      "0019-fix-missing-swap-slots",
+      "0020-sync-component-id-with-near-main",
+      "0021-fix-shape-svg-attrs",
+      "0022-normalize-component-root-and-resync",
+      "0023-repair-token-themes-with-inexistent-sets",
+      "0024b-fix-stroke-cap-placement",
+      "0025-repair-empty-text-content",
+      "0026-fix-svg-raw-shapes-uuids"
+     ]
+    },
+    "version": 67,
+    "project-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af34b1ea"
+    ],
+    "created-at": [
+     "inst",
+     1797452617945
+    ],
+    "backend": "db",
+    "data": {
+     "pages": [
+      [
+       "uuid",
+       "69b11a1b-8289-80f2-8009-1b65af3661ab"
+      ]
+     ],
+     "pages-index": {
+      "69b11a1b-8289-80f2-8009-1b65af3661ab": {
+       "objects": {
+        "00000000-0000-0000-0000-000000000000": {
+         "__tag": "~#shape",
+         "val": {
+          "y": 0,
+          "hide-fill-on-export": false,
+          "transform": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "rotation": 0,
+          "name": "Root Frame",
+          "width": 0.01,
+          "type": [
+           "kw",
+           "frame"
+          ],
+          "points": [
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.0,
+             "y": 0.0
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.01,
+             "y": 0.0
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.01,
+             "y": 0.01
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.0,
+             "y": 0.01
+            }
+           }
+          ],
+          "r2": 0,
+          "proportion-lock": false,
+          "transform-inverse": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "r3": 0,
+          "r1": 0,
+          "id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "parent-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "frame-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "strokes": [],
+          "x": 0,
+          "proportion": 1.0,
+          "r4": 0,
+          "selrect": {
+           "__tag": "~#rect",
+           "val": {
+            "x": 0,
+            "y": 0,
+            "width": 0.01,
+            "height": 0.01,
+            "x1": 0,
+            "y1": 0,
+            "x2": 0.01,
+            "y2": 0.01
+           }
+          },
+          "fills": [
+           {
+            "fill-color": "#FFFFFF",
+            "fill-opacity": 1
+           }
+          ],
+          "flip-x": null,
+          "height": 0.01,
+          "flip-y": null,
+          "shapes": [
+           [
+            "uuid",
+            "0fb97010-ab00-4142-81f4-db811872204a"
+           ]
+          ]
+         }
+        },
+        "0fb97010-ab00-4142-81f4-db811872204a": {
+         "__tag": "~#shape",
+         "val": {
+          "y": 20,
+          "transform": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "rotation": 0,
+          "grow-type": [
+           "kw",
+           "fixed"
+          ],
+          "hide-in-viewer": false,
+          "name": "Oracle Rect",
+          "width": 100,
+          "type": [
+           "kw",
+           "rect"
+          ],
+          "points": [
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 10,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 110,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 110,
+             "y": 70
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 10,
+             "y": 70
+            }
+           }
+          ],
+          "r2": 0,
+          "proportion-lock": false,
+          "transform-inverse": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "r3": 0,
+          "r1": 0,
+          "id": [
+           "uuid",
+           "0fb97010-ab00-4142-81f4-db811872204a"
+          ],
+          "parent-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "frame-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "strokes": [],
+          "x": 10,
+          "proportion": 1,
+          "r4": 0,
+          "selrect": {
+           "__tag": "~#rect",
+           "val": {
+            "x": 10,
+            "y": 20,
+            "width": 100,
+            "height": 50,
+            "x1": 10,
+            "y1": 20,
+            "x2": 110,
+            "y2": 70
+           }
+          },
+          "fills": [
+           {
+            "fill-color": "#FF0000",
+            "fill-opacity": 1
+           }
+          ],
+          "flip-x": null,
+          "height": 50,
+          "flip-y": null,
+          "shapes": []
+         }
+        }
+       },
+       "id": [
+        "uuid",
+        "69b11a1b-8289-80f2-8009-1b65af3661ab"
+       ],
+       "name": "Page 1"
+      }
+     },
+     "id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af3661aa"
+     ],
+     "options": {
+      "components-v2": true,
+      "base-font-size": "16px"
+     },
+     "tokens-lib": {
+      "__tag": "~#penpot/tokens-lib",
+      "val": {
+       "sets": {
+        "__tag": "~#ordered-map",
+        "val": [
+         [
+          "S-Set 1",
+          {
+           "__tag": "~#penpot/token-set",
+           "val": {
+            "id": [
+             "uuid",
+             "6f67aeff-1ed2-4266-8517-d0e0f4c2f802"
+            ],
+            "name": "Set 1",
+            "description": "",
+            "modified-at": [
+             "inst",
+             1797452618034
+            ],
+            "tokens": {
+             "__tag": "~#ordered-map",
+             "val": [
+              [
+               "brand",
+               {
+                "__tag": "~#penpot/token",
+                "val": {
+                 "id": [
+                  "uuid",
+                  "9254f7ef-0322-4714-8cd0-cf3b9f72ac26"
+                 ],
+                 "name": "brand",
+                 "type": [
+                  "kw",
+                  "color"
+                 ],
+                 "value": "#3366FF",
+                 "description": "",
+                 "modified-at": [
+                  "inst",
+                  1797452618034
+                 ]
+                }
+               }
+              ]
+             ]
+            }
+           }
+          }
+         ]
+        ]
+       },
+       "themes": {
+        "__tag": "~#ordered-map",
+        "val": [
+         [
+          "",
+          {
+           "__tag": "~#ordered-map",
+           "val": [
+            [
+             "__PENPOT__HIDDEN__TOKEN__THEME__",
+             {
+              "__tag": "~#penpot/token-theme",
+              "val": {
+               "id": [
+                "uuid",
+                "00000000-0000-0000-0000-000000000000"
+               ],
+               "name": "__PENPOT__HIDDEN__TOKEN__THEME__",
+               "group": "",
+               "description": "",
+               "is-source": false,
+               "external-id": "",
+               "modified-at": [
+                "inst",
+                1797450000000
+               ],
+               "sets": {
+                "__tag": "~#set",
+                "val": []
+               }
+              }
+             }
+            ]
+           ]
+          }
+         ]
+        ]
+       },
+       "active-themes": {
+        "__tag": "~#set",
+        "val": []
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "command": "update-file",
+   "method": "POST",
+   "params": [
+    "^ ",
+    "~:id",
+    "~u69b11a1b-8289-80f2-8009-1b65af3661aa",
+    "~:revn",
+    3,
+    "~:vern",
+    0,
+    "~:session-id",
+    "~u4e0353b3-ed64-46bd-9718-a8120c03aac5",
+    "~:changes",
+    [
+     [
+      "^ ",
+      "~:type",
+      "~:add-obj",
+      "~:id",
+      "~uaa80e459-8c61-4ad9-9b47-b35f1b5eb60a",
+      "~:page-id",
+      "~u69b11a1b-8289-80f2-8009-1b65af3661ab",
+      "~:frame-id",
+      "~u00000000-0000-0000-0000-000000000000",
+      "~:parent-id",
+      "~u00000000-0000-0000-0000-000000000000",
+      "~:obj",
+      [
+       "^ ",
+       "~:id",
+       "~uaa80e459-8c61-4ad9-9b47-b35f1b5eb60a",
+       "~:type",
+       "~:rect",
+       "~:name",
+       "Comp Rect",
+       "~:x",
+       200,
+       "~:y",
+       20,
+       "~:width",
+       80,
+       "~:height",
+       40,
+       "~:rotation",
+       0,
+       "~:selrect",
+       [
+        "^ ",
+        "~:x",
+        200,
+        "~:y",
+        20,
+        "~:width",
+        80,
+        "~:height",
+        40,
+        "~:x1",
+        200,
+        "~:y1",
+        20,
+        "~:x2",
+        280,
+        "~:y2",
+        60
+       ],
+       "~:points",
+       [
+        [
+         "^ ",
+         "~:x",
+         200,
+         "~:y",
+         20
+        ],
+        [
+         "^ ",
+         "~:x",
+         280,
+         "~:y",
+         20
+        ],
+        [
+         "^ ",
+         "~:x",
+         280,
+         "~:y",
+         60
+        ],
+        [
+         "^ ",
+         "~:x",
+         200,
+         "~:y",
+         60
+        ]
+       ],
+       "~:transform",
+       [
+        "^ ",
+        "~:a",
+        1,
+        "~:b",
+        0,
+        "~:c",
+        0,
+        "~:d",
+        1,
+        "~:e",
+        0,
+        "~:f",
+        0
+       ],
+       "~:transform-inverse",
+       [
+        "^ ",
+        "~:a",
+        1,
+        "~:b",
+        0,
+        "~:c",
+        0,
+        "~:d",
+        1,
+        "~:e",
+        0,
+        "~:f",
+        0
+       ],
+       "~:frame-id",
+       "~u00000000-0000-0000-0000-000000000000",
+       "~:parent-id",
+       "~u00000000-0000-0000-0000-000000000000",
+       "~:shapes",
+       [],
+       "~:proportion",
+       1,
+       "~:proportion-lock",
+       false,
+       "~:r1",
+       0,
+       "~:r2",
+       0,
+       "~:r3",
+       0,
+       "~:r4",
+       0,
+       "~:fills",
+       [
+        [
+         "^ ",
+         "~:fill-color",
+         "#00FF00",
+         "~:fill-opacity",
+         1
+        ]
+       ],
+       "~:strokes",
+       [],
+       "~:hide-in-viewer",
+       false,
+       "~:grow-type",
+       "~:fixed",
+       "~:component-id",
+       "~uc172e968-526b-4c00-83c0-969bad9888e1",
+       "~:component-root",
+       true
+      ]
+     ],
+     [
+      "^ ",
+      "~:type",
+      "~:add-component",
+      "~:id",
+      "~uc172e968-526b-4c00-83c0-969bad9888e1",
+      "~:name",
+      "Comp",
+      "~:path",
+      "",
+      "~:main-instance-id",
+      "~uaa80e459-8c61-4ad9-9b47-b35f1b5eb60a",
+      "~:main-instance-page",
+      "~u69b11a1b-8289-80f2-8009-1b65af3661ab"
+     ]
+    ]
+   ],
+   "status": 200,
+   "response": {
+    "revn": 3,
+    "lagged": [
+     {
+      "id": [
+       "uuid",
+       "69b11a1b-8289-80f2-8009-1b65af51838d"
+      ],
+      "revn": 4,
+      "file-id": [
+       "uuid",
+       "69b11a1b-8289-80f2-8009-1b65af3661aa"
+      ],
+      "session-id": [
+       "uuid",
+       "4e0353b3-ed64-46bd-9718-a8120c03aac5"
+      ],
+      "changes": [
+       {
+        "type": [
+         "kw",
+         "add-obj"
+        ],
+        "id": [
+         "uuid",
+         "aa80e459-8c61-4ad9-9b47-b35f1b5eb60a"
+        ],
+        "page-id": [
+         "uuid",
+         "69b11a1b-8289-80f2-8009-1b65af3661ab"
+        ],
+        "frame-id": [
+         "uuid",
+         "00000000-0000-0000-0000-000000000000"
+        ],
+        "parent-id": [
+         "uuid",
+         "00000000-0000-0000-0000-000000000000"
+        ],
+        "obj": {
+         "__tag": "~#shape",
+         "val": {
+          "y": 20,
+          "transform": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "rotation": 0,
+          "grow-type": [
+           "kw",
+           "fixed"
+          ],
+          "hide-in-viewer": false,
+          "name": "Comp Rect",
+          "width": 80,
+          "type": [
+           "kw",
+           "rect"
+          ],
+          "points": [
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 200,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 280,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 280,
+             "y": 60
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 200,
+             "y": 60
+            }
+           }
+          ],
+          "r2": 0,
+          "component-root": true,
+          "proportion-lock": false,
+          "transform-inverse": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "r3": 0,
+          "r1": 0,
+          "id": [
+           "uuid",
+           "aa80e459-8c61-4ad9-9b47-b35f1b5eb60a"
+          ],
+          "parent-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "component-id": [
+           "uuid",
+           "c172e968-526b-4c00-83c0-969bad9888e1"
+          ],
+          "frame-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "strokes": [],
+          "x": 200,
+          "proportion": 1,
+          "r4": 0,
+          "selrect": {
+           "__tag": "~#rect",
+           "val": {
+            "x": 200,
+            "y": 20,
+            "width": 80,
+            "height": 40,
+            "x1": 200,
+            "y1": 20,
+            "x2": 280,
+            "y2": 60
+           }
+          },
+          "fills": [
+           {
+            "fill-color": "#00FF00",
+            "fill-opacity": 1
+           }
+          ],
+          "flip-x": null,
+          "height": 40,
+          "flip-y": null,
+          "shapes": []
+         }
+        }
+       },
+       {
+        "type": [
+         "kw",
+         "add-component"
+        ],
+        "id": [
+         "uuid",
+         "c172e968-526b-4c00-83c0-969bad9888e1"
+        ],
+        "name": "Comp",
+        "path": "",
+        "main-instance-id": [
+         "uuid",
+         "aa80e459-8c61-4ad9-9b47-b35f1b5eb60a"
+        ],
+        "main-instance-page": [
+         "uuid",
+         "69b11a1b-8289-80f2-8009-1b65af3661ab"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "command": "get-file",
+   "method": "GET",
+   "params": {
+    "id": "69b11a1b-8289-80f2-8009-1b65af3661aa"
+   },
+   "status": 200,
+   "response": {
+    "features": {
+     "__tag": "~#set",
+     "val": [
+      "fdata/path-data",
+      "plugins/runtime",
+      "design-tokens/v1",
+      "variants/v1",
+      "layout/grid",
+      "styles/v2",
+      "fdata/objects-map",
+      "tokens/numeric-input",
+      "render-wasm/v1",
+      "components/v2",
+      "fdata/shape-data-type"
+     ]
+    },
+    "team-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af1cae33"
+    ],
+    "permissions": {
+     "type": [
+      "kw",
+      "membership"
+     ],
+     "is-owner": true,
+     "is-admin": true,
+     "can-edit": true,
+     "can-read": true,
+     "is-logged": true
+    },
+    "has-media-trimmed": false,
+    "comment-thread-seqn": 0,
+    "name": "Oracle file",
+    "revn": 4,
+    "modified-at": [
+     "inst",
+     1797452618053
+    ],
+    "vern": 0,
+    "id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af3661aa"
+    ],
+    "is-shared": false,
+    "migrations": {
+     "__tag": "~#ordered-set",
+     "val": [
+      "legacy-2",
+      "legacy-3",
+      "legacy-5",
+      "legacy-6",
+      "legacy-7",
+      "legacy-8",
+      "legacy-9",
+      "legacy-10",
+      "legacy-11",
+      "legacy-12",
+      "legacy-13",
+      "legacy-14",
+      "legacy-16",
+      "legacy-17",
+      "legacy-18",
+      "legacy-19",
+      "legacy-25",
+      "legacy-26",
+      "legacy-27",
+      "legacy-28",
+      "legacy-29",
+      "legacy-31",
+      "legacy-32",
+      "legacy-33",
+      "legacy-34",
+      "legacy-36",
+      "legacy-37",
+      "legacy-38",
+      "legacy-39",
+      "legacy-40",
+      "legacy-41",
+      "legacy-42",
+      "legacy-43",
+      "legacy-44",
+      "legacy-45",
+      "legacy-46",
+      "legacy-47",
+      "legacy-48",
+      "legacy-49",
+      "legacy-50",
+      "legacy-51",
+      "legacy-52",
+      "legacy-53",
+      "legacy-54",
+      "legacy-55",
+      "legacy-56",
+      "legacy-57",
+      "legacy-59",
+      "legacy-62",
+      "legacy-65",
+      "legacy-66",
+      "legacy-67",
+      "0001-remove-tokens-from-groups",
+      "0002-normalize-bool-content-v2",
+      "0002-clean-shape-interactions",
+      "0003-fix-root-shape",
+      "0003-convert-path-content-v2",
+      "0005-deprecate-image-type",
+      "0006-fix-old-texts-fills",
+      "0008-fix-library-colors-v4",
+      "0009-clean-library-colors",
+      "0009-add-partial-text-touched-flags",
+      "0010-fix-swap-slots-pointing-non-existent-shapes",
+      "0011-fix-invalid-text-touched-flags",
+      "0012-fix-position-data",
+      "0013-fix-component-path",
+      "0013-clear-invalid-strokes-and-fills",
+      "0014-fix-tokens-lib-duplicate-ids",
+      "0014-clear-components-nil-objects",
+      "0015-fix-text-attrs-blank-strings",
+      "0015-clean-shadow-color",
+      "0016-copy-fills-from-position-data-to-text-node",
+      "0017-fix-layout-flex-dir",
+      "0018-remove-unneeded-objects-from-components",
+      "0019-fix-missing-swap-slots",
+      "0020-sync-component-id-with-near-main",
+      "0021-fix-shape-svg-attrs",
+      "0022-normalize-component-root-and-resync",
+      "0023-repair-token-themes-with-inexistent-sets",
+      "0024b-fix-stroke-cap-placement",
+      "0025-repair-empty-text-content",
+      "0026-fix-svg-raw-shapes-uuids"
+     ]
+    },
+    "version": 67,
+    "project-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af34b1ea"
+    ],
+    "created-at": [
+     "inst",
+     1797452617945
+    ],
+    "backend": "db",
+    "data": {
+     "pages": [
+      [
+       "uuid",
+       "69b11a1b-8289-80f2-8009-1b65af3661ab"
+      ]
+     ],
+     "pages-index": {
+      "69b11a1b-8289-80f2-8009-1b65af3661ab": {
+       "objects": {
+        "00000000-0000-0000-0000-000000000000": {
+         "__tag": "~#shape",
+         "val": {
+          "y": 0,
+          "hide-fill-on-export": false,
+          "transform": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "rotation": 0,
+          "name": "Root Frame",
+          "width": 0.01,
+          "type": [
+           "kw",
+           "frame"
+          ],
+          "points": [
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.0,
+             "y": 0.0
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.01,
+             "y": 0.0
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.01,
+             "y": 0.01
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.0,
+             "y": 0.01
+            }
+           }
+          ],
+          "r2": 0,
+          "proportion-lock": false,
+          "transform-inverse": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "r3": 0,
+          "r1": 0,
+          "id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "parent-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "frame-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "strokes": [],
+          "x": 0,
+          "proportion": 1.0,
+          "r4": 0,
+          "selrect": {
+           "__tag": "~#rect",
+           "val": {
+            "x": 0,
+            "y": 0,
+            "width": 0.01,
+            "height": 0.01,
+            "x1": 0,
+            "y1": 0,
+            "x2": 0.01,
+            "y2": 0.01
+           }
+          },
+          "fills": [
+           {
+            "fill-color": "#FFFFFF",
+            "fill-opacity": 1
+           }
+          ],
+          "flip-x": null,
+          "height": 0.01,
+          "flip-y": null,
+          "shapes": [
+           [
+            "uuid",
+            "0fb97010-ab00-4142-81f4-db811872204a"
+           ],
+           [
+            "uuid",
+            "aa80e459-8c61-4ad9-9b47-b35f1b5eb60a"
+           ]
+          ]
+         }
+        },
+        "0fb97010-ab00-4142-81f4-db811872204a": {
+         "__tag": "~#shape",
+         "val": {
+          "y": 20,
+          "transform": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "rotation": 0,
+          "grow-type": [
+           "kw",
+           "fixed"
+          ],
+          "hide-in-viewer": false,
+          "name": "Oracle Rect",
+          "width": 100,
+          "type": [
+           "kw",
+           "rect"
+          ],
+          "points": [
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 10,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 110,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 110,
+             "y": 70
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 10,
+             "y": 70
+            }
+           }
+          ],
+          "r2": 0,
+          "proportion-lock": false,
+          "transform-inverse": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "r3": 0,
+          "r1": 0,
+          "id": [
+           "uuid",
+           "0fb97010-ab00-4142-81f4-db811872204a"
+          ],
+          "parent-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "frame-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "strokes": [],
+          "x": 10,
+          "proportion": 1,
+          "r4": 0,
+          "selrect": {
+           "__tag": "~#rect",
+           "val": {
+            "x": 10,
+            "y": 20,
+            "width": 100,
+            "height": 50,
+            "x1": 10,
+            "y1": 20,
+            "x2": 110,
+            "y2": 70
+           }
+          },
+          "fills": [
+           {
+            "fill-color": "#FF0000",
+            "fill-opacity": 1
+           }
+          ],
+          "flip-x": null,
+          "height": 50,
+          "flip-y": null,
+          "shapes": []
+         }
+        },
+        "aa80e459-8c61-4ad9-9b47-b35f1b5eb60a": {
+         "__tag": "~#shape",
+         "val": {
+          "y": 20,
+          "transform": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "rotation": 0,
+          "grow-type": [
+           "kw",
+           "fixed"
+          ],
+          "hide-in-viewer": false,
+          "name": "Comp Rect",
+          "width": 80,
+          "type": [
+           "kw",
+           "rect"
+          ],
+          "points": [
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 200,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 280,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 280,
+             "y": 60
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 200,
+             "y": 60
+            }
+           }
+          ],
+          "r2": 0,
+          "component-root": true,
+          "proportion-lock": false,
+          "transform-inverse": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "r3": 0,
+          "r1": 0,
+          "id": [
+           "uuid",
+           "aa80e459-8c61-4ad9-9b47-b35f1b5eb60a"
+          ],
+          "parent-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "component-id": [
+           "uuid",
+           "c172e968-526b-4c00-83c0-969bad9888e1"
+          ],
+          "frame-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "strokes": [],
+          "x": 200,
+          "proportion": 1,
+          "r4": 0,
+          "selrect": {
+           "__tag": "~#rect",
+           "val": {
+            "x": 200,
+            "y": 20,
+            "width": 80,
+            "height": 40,
+            "x1": 200,
+            "y1": 20,
+            "x2": 280,
+            "y2": 60
+           }
+          },
+          "fills": [
+           {
+            "fill-color": "#00FF00",
+            "fill-opacity": 1
+           }
+          ],
+          "flip-x": null,
+          "height": 40,
+          "flip-y": null,
+          "shapes": []
+         }
+        }
+       },
+       "id": [
+        "uuid",
+        "69b11a1b-8289-80f2-8009-1b65af3661ab"
+       ],
+       "name": "Page 1"
+      }
+     },
+     "id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af3661aa"
+     ],
+     "options": {
+      "components-v2": true,
+      "base-font-size": "16px"
+     },
+     "tokens-lib": {
+      "__tag": "~#penpot/tokens-lib",
+      "val": {
+       "sets": {
+        "__tag": "~#ordered-map",
+        "val": [
+         [
+          "S-Set 1",
+          {
+           "__tag": "~#penpot/token-set",
+           "val": {
+            "id": [
+             "uuid",
+             "6f67aeff-1ed2-4266-8517-d0e0f4c2f802"
+            ],
+            "name": "Set 1",
+            "description": "",
+            "modified-at": [
+             "inst",
+             1797452618034
+            ],
+            "tokens": {
+             "__tag": "~#ordered-map",
+             "val": [
+              [
+               "brand",
+               {
+                "__tag": "~#penpot/token",
+                "val": {
+                 "id": [
+                  "uuid",
+                  "9254f7ef-0322-4714-8cd0-cf3b9f72ac26"
+                 ],
+                 "name": "brand",
+                 "type": [
+                  "kw",
+                  "color"
+                 ],
+                 "value": "#3366FF",
+                 "description": "",
+                 "modified-at": [
+                  "inst",
+                  1797452618034
+                 ]
+                }
+               }
+              ]
+             ]
+            }
+           }
+          }
+         ]
+        ]
+       },
+       "themes": {
+        "__tag": "~#ordered-map",
+        "val": [
+         [
+          "",
+          {
+           "__tag": "~#ordered-map",
+           "val": [
+            [
+             "__PENPOT__HIDDEN__TOKEN__THEME__",
+             {
+              "__tag": "~#penpot/token-theme",
+              "val": {
+               "id": [
+                "uuid",
+                "00000000-0000-0000-0000-000000000000"
+               ],
+               "name": "__PENPOT__HIDDEN__TOKEN__THEME__",
+               "group": "",
+               "description": "",
+               "is-source": false,
+               "external-id": "",
+               "modified-at": [
+                "inst",
+                1797450000000
+               ],
+               "sets": {
+                "__tag": "~#set",
+                "val": []
+               }
+              }
+             }
+            ]
+           ]
+          }
+         ]
+        ]
+       },
+       "active-themes": {
+        "__tag": "~#set",
+        "val": []
+       }
+      }
+     },
+     "components": {
+      "c172e968-526b-4c00-83c0-969bad9888e1": {
+       "id": [
+        "uuid",
+        "c172e968-526b-4c00-83c0-969bad9888e1"
+       ],
+       "name": "Comp",
+       "path": "",
+       "modified-at": [
+        "inst",
+        1797452618054
+       ],
+       "main-instance-id": [
+        "uuid",
+        "aa80e459-8c61-4ad9-9b47-b35f1b5eb60a"
+       ],
+       "main-instance-page": [
+        "uuid",
+        "69b11a1b-8289-80f2-8009-1b65af3661ab"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "command": "get-file",
+   "method": "GET",
+   "params": {
+    "id": "69b11a1b-8289-80f2-8009-1b65af3661aa"
+   },
+   "status": 200,
+   "response": {
+    "features": {
+     "__tag": "~#set",
+     "val": [
+      "fdata/path-data",
+      "plugins/runtime",
+      "design-tokens/v1",
+      "variants/v1",
+      "layout/grid",
+      "styles/v2",
+      "fdata/objects-map",
+      "tokens/numeric-input",
+      "render-wasm/v1",
+      "components/v2",
+      "fdata/shape-data-type"
+     ]
+    },
+    "team-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af1cae33"
+    ],
+    "permissions": {
+     "type": [
+      "kw",
+      "membership"
+     ],
+     "is-owner": true,
+     "is-admin": true,
+     "can-edit": true,
+     "can-read": true,
+     "is-logged": true
+    },
+    "has-media-trimmed": false,
+    "comment-thread-seqn": 0,
+    "name": "Oracle file",
+    "revn": 4,
+    "modified-at": [
+     "inst",
+     1797452618053
+    ],
+    "vern": 0,
+    "id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af3661aa"
+    ],
+    "is-shared": false,
+    "migrations": {
+     "__tag": "~#ordered-set",
+     "val": [
+      "legacy-2",
+      "legacy-3",
+      "legacy-5",
+      "legacy-6",
+      "legacy-7",
+      "legacy-8",
+      "legacy-9",
+      "legacy-10",
+      "legacy-11",
+      "legacy-12",
+      "legacy-13",
+      "legacy-14",
+      "legacy-16",
+      "legacy-17",
+      "legacy-18",
+      "legacy-19",
+      "legacy-25",
+      "legacy-26",
+      "legacy-27",
+      "legacy-28",
+      "legacy-29",
+      "legacy-31",
+      "legacy-32",
+      "legacy-33",
+      "legacy-34",
+      "legacy-36",
+      "legacy-37",
+      "legacy-38",
+      "legacy-39",
+      "legacy-40",
+      "legacy-41",
+      "legacy-42",
+      "legacy-43",
+      "legacy-44",
+      "legacy-45",
+      "legacy-46",
+      "legacy-47",
+      "legacy-48",
+      "legacy-49",
+      "legacy-50",
+      "legacy-51",
+      "legacy-52",
+      "legacy-53",
+      "legacy-54",
+      "legacy-55",
+      "legacy-56",
+      "legacy-57",
+      "legacy-59",
+      "legacy-62",
+      "legacy-65",
+      "legacy-66",
+      "legacy-67",
+      "0001-remove-tokens-from-groups",
+      "0002-normalize-bool-content-v2",
+      "0002-clean-shape-interactions",
+      "0003-fix-root-shape",
+      "0003-convert-path-content-v2",
+      "0005-deprecate-image-type",
+      "0006-fix-old-texts-fills",
+      "0008-fix-library-colors-v4",
+      "0009-clean-library-colors",
+      "0009-add-partial-text-touched-flags",
+      "0010-fix-swap-slots-pointing-non-existent-shapes",
+      "0011-fix-invalid-text-touched-flags",
+      "0012-fix-position-data",
+      "0013-fix-component-path",
+      "0013-clear-invalid-strokes-and-fills",
+      "0014-fix-tokens-lib-duplicate-ids",
+      "0014-clear-components-nil-objects",
+      "0015-fix-text-attrs-blank-strings",
+      "0015-clean-shadow-color",
+      "0016-copy-fills-from-position-data-to-text-node",
+      "0017-fix-layout-flex-dir",
+      "0018-remove-unneeded-objects-from-components",
+      "0019-fix-missing-swap-slots",
+      "0020-sync-component-id-with-near-main",
+      "0021-fix-shape-svg-attrs",
+      "0022-normalize-component-root-and-resync",
+      "0023-repair-token-themes-with-inexistent-sets",
+      "0024b-fix-stroke-cap-placement",
+      "0025-repair-empty-text-content",
+      "0026-fix-svg-raw-shapes-uuids"
+     ]
+    },
+    "version": 67,
+    "project-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af34b1ea"
+    ],
+    "created-at": [
+     "inst",
+     1797452617945
+    ],
+    "backend": "db",
+    "data": {
+     "pages": [
+      [
+       "uuid",
+       "69b11a1b-8289-80f2-8009-1b65af3661ab"
+      ]
+     ],
+     "pages-index": {
+      "69b11a1b-8289-80f2-8009-1b65af3661ab": {
+       "objects": {
+        "00000000-0000-0000-0000-000000000000": {
+         "__tag": "~#shape",
+         "val": {
+          "y": 0,
+          "hide-fill-on-export": false,
+          "transform": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "rotation": 0,
+          "name": "Root Frame",
+          "width": 0.01,
+          "type": [
+           "kw",
+           "frame"
+          ],
+          "points": [
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.0,
+             "y": 0.0
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.01,
+             "y": 0.0
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.01,
+             "y": 0.01
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.0,
+             "y": 0.01
+            }
+           }
+          ],
+          "r2": 0,
+          "proportion-lock": false,
+          "transform-inverse": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "r3": 0,
+          "r1": 0,
+          "id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "parent-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "frame-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "strokes": [],
+          "x": 0,
+          "proportion": 1.0,
+          "r4": 0,
+          "selrect": {
+           "__tag": "~#rect",
+           "val": {
+            "x": 0,
+            "y": 0,
+            "width": 0.01,
+            "height": 0.01,
+            "x1": 0,
+            "y1": 0,
+            "x2": 0.01,
+            "y2": 0.01
+           }
+          },
+          "fills": [
+           {
+            "fill-color": "#FFFFFF",
+            "fill-opacity": 1
+           }
+          ],
+          "flip-x": null,
+          "height": 0.01,
+          "flip-y": null,
+          "shapes": [
+           [
+            "uuid",
+            "0fb97010-ab00-4142-81f4-db811872204a"
+           ],
+           [
+            "uuid",
+            "aa80e459-8c61-4ad9-9b47-b35f1b5eb60a"
+           ]
+          ]
+         }
+        },
+        "0fb97010-ab00-4142-81f4-db811872204a": {
+         "__tag": "~#shape",
+         "val": {
+          "y": 20,
+          "transform": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "rotation": 0,
+          "grow-type": [
+           "kw",
+           "fixed"
+          ],
+          "hide-in-viewer": false,
+          "name": "Oracle Rect",
+          "width": 100,
+          "type": [
+           "kw",
+           "rect"
+          ],
+          "points": [
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 10,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 110,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 110,
+             "y": 70
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 10,
+             "y": 70
+            }
+           }
+          ],
+          "r2": 0,
+          "proportion-lock": false,
+          "transform-inverse": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "r3": 0,
+          "r1": 0,
+          "id": [
+           "uuid",
+           "0fb97010-ab00-4142-81f4-db811872204a"
+          ],
+          "parent-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "frame-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "strokes": [],
+          "x": 10,
+          "proportion": 1,
+          "r4": 0,
+          "selrect": {
+           "__tag": "~#rect",
+           "val": {
+            "x": 10,
+            "y": 20,
+            "width": 100,
+            "height": 50,
+            "x1": 10,
+            "y1": 20,
+            "x2": 110,
+            "y2": 70
+           }
+          },
+          "fills": [
+           {
+            "fill-color": "#FF0000",
+            "fill-opacity": 1
+           }
+          ],
+          "flip-x": null,
+          "height": 50,
+          "flip-y": null,
+          "shapes": []
+         }
+        },
+        "aa80e459-8c61-4ad9-9b47-b35f1b5eb60a": {
+         "__tag": "~#shape",
+         "val": {
+          "y": 20,
+          "transform": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "rotation": 0,
+          "grow-type": [
+           "kw",
+           "fixed"
+          ],
+          "hide-in-viewer": false,
+          "name": "Comp Rect",
+          "width": 80,
+          "type": [
+           "kw",
+           "rect"
+          ],
+          "points": [
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 200,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 280,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 280,
+             "y": 60
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 200,
+             "y": 60
+            }
+           }
+          ],
+          "r2": 0,
+          "component-root": true,
+          "proportion-lock": false,
+          "transform-inverse": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "r3": 0,
+          "r1": 0,
+          "id": [
+           "uuid",
+           "aa80e459-8c61-4ad9-9b47-b35f1b5eb60a"
+          ],
+          "parent-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "component-id": [
+           "uuid",
+           "c172e968-526b-4c00-83c0-969bad9888e1"
+          ],
+          "frame-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "strokes": [],
+          "x": 200,
+          "proportion": 1,
+          "r4": 0,
+          "selrect": {
+           "__tag": "~#rect",
+           "val": {
+            "x": 200,
+            "y": 20,
+            "width": 80,
+            "height": 40,
+            "x1": 200,
+            "y1": 20,
+            "x2": 280,
+            "y2": 60
+           }
+          },
+          "fills": [
+           {
+            "fill-color": "#00FF00",
+            "fill-opacity": 1
+           }
+          ],
+          "flip-x": null,
+          "height": 40,
+          "flip-y": null,
+          "shapes": []
+         }
+        }
+       },
+       "id": [
+        "uuid",
+        "69b11a1b-8289-80f2-8009-1b65af3661ab"
+       ],
+       "name": "Page 1"
+      }
+     },
+     "id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af3661aa"
+     ],
+     "options": {
+      "components-v2": true,
+      "base-font-size": "16px"
+     },
+     "tokens-lib": {
+      "__tag": "~#penpot/tokens-lib",
+      "val": {
+       "sets": {
+        "__tag": "~#ordered-map",
+        "val": [
+         [
+          "S-Set 1",
+          {
+           "__tag": "~#penpot/token-set",
+           "val": {
+            "id": [
+             "uuid",
+             "6f67aeff-1ed2-4266-8517-d0e0f4c2f802"
+            ],
+            "name": "Set 1",
+            "description": "",
+            "modified-at": [
+             "inst",
+             1797452618034
+            ],
+            "tokens": {
+             "__tag": "~#ordered-map",
+             "val": [
+              [
+               "brand",
+               {
+                "__tag": "~#penpot/token",
+                "val": {
+                 "id": [
+                  "uuid",
+                  "9254f7ef-0322-4714-8cd0-cf3b9f72ac26"
+                 ],
+                 "name": "brand",
+                 "type": [
+                  "kw",
+                  "color"
+                 ],
+                 "value": "#3366FF",
+                 "description": "",
+                 "modified-at": [
+                  "inst",
+                  1797452618034
+                 ]
+                }
+               }
+              ]
+             ]
+            }
+           }
+          }
+         ]
+        ]
+       },
+       "themes": {
+        "__tag": "~#ordered-map",
+        "val": [
+         [
+          "",
+          {
+           "__tag": "~#ordered-map",
+           "val": [
+            [
+             "__PENPOT__HIDDEN__TOKEN__THEME__",
+             {
+              "__tag": "~#penpot/token-theme",
+              "val": {
+               "id": [
+                "uuid",
+                "00000000-0000-0000-0000-000000000000"
+               ],
+               "name": "__PENPOT__HIDDEN__TOKEN__THEME__",
+               "group": "",
+               "description": "",
+               "is-source": false,
+               "external-id": "",
+               "modified-at": [
+                "inst",
+                1797450000000
+               ],
+               "sets": {
+                "__tag": "~#set",
+                "val": []
+               }
+              }
+             }
+            ]
+           ]
+          }
+         ]
+        ]
+       },
+       "active-themes": {
+        "__tag": "~#set",
+        "val": []
+       }
+      }
+     },
+     "components": {
+      "c172e968-526b-4c00-83c0-969bad9888e1": {
+       "id": [
+        "uuid",
+        "c172e968-526b-4c00-83c0-969bad9888e1"
+       ],
+       "name": "Comp",
+       "path": "",
+       "modified-at": [
+        "inst",
+        1797452618054
+       ],
+       "main-instance-id": [
+        "uuid",
+        "aa80e459-8c61-4ad9-9b47-b35f1b5eb60a"
+       ],
+       "main-instance-page": [
+        "uuid",
+        "69b11a1b-8289-80f2-8009-1b65af3661ab"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "command": "update-file",
+   "method": "POST",
+   "params": [
+    "^ ",
+    "~:id",
+    "~u69b11a1b-8289-80f2-8009-1b65af3661aa",
+    "~:revn",
+    4,
+    "~:vern",
+    0,
+    "~:session-id",
+    "~u4e0353b3-ed64-46bd-9718-a8120c03aac5",
+    "~:changes",
+    [
+     [
+      "^ ",
+      "~:type",
+      "~:del-component",
+      "~:id",
+      "~uc172e968-526b-4c00-83c0-969bad9888e1"
+     ]
+    ]
+   ],
+   "status": 200,
+   "response": {
+    "revn": 4,
+    "lagged": [
+     {
+      "id": [
+       "uuid",
+       "69b11a1b-8289-80f2-8009-1b65af59140e"
+      ],
+      "revn": 5,
+      "file-id": [
+       "uuid",
+       "69b11a1b-8289-80f2-8009-1b65af3661aa"
+      ],
+      "session-id": [
+       "uuid",
+       "4e0353b3-ed64-46bd-9718-a8120c03aac5"
+      ],
+      "changes": [
+       {
+        "type": [
+         "kw",
+         "del-component"
+        ],
+        "id": [
+         "uuid",
+         "c172e968-526b-4c00-83c0-969bad9888e1"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "command": "get-file",
+   "method": "GET",
+   "params": {
+    "id": "69b11a1b-8289-80f2-8009-1b65af3661aa"
+   },
+   "status": 200,
+   "response": {
+    "features": {
+     "__tag": "~#set",
+     "val": [
+      "fdata/path-data",
+      "plugins/runtime",
+      "design-tokens/v1",
+      "variants/v1",
+      "layout/grid",
+      "styles/v2",
+      "fdata/objects-map",
+      "tokens/numeric-input",
+      "render-wasm/v1",
+      "components/v2",
+      "fdata/shape-data-type"
+     ]
+    },
+    "team-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af1cae33"
+    ],
+    "permissions": {
+     "type": [
+      "kw",
+      "membership"
+     ],
+     "is-owner": true,
+     "is-admin": true,
+     "can-edit": true,
+     "can-read": true,
+     "is-logged": true
+    },
+    "has-media-trimmed": false,
+    "comment-thread-seqn": 0,
+    "name": "Oracle file",
+    "revn": 5,
+    "modified-at": [
+     "inst",
+     1797452618083
+    ],
+    "vern": 0,
+    "id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af3661aa"
+    ],
+    "is-shared": false,
+    "migrations": {
+     "__tag": "~#ordered-set",
+     "val": [
+      "legacy-2",
+      "legacy-3",
+      "legacy-5",
+      "legacy-6",
+      "legacy-7",
+      "legacy-8",
+      "legacy-9",
+      "legacy-10",
+      "legacy-11",
+      "legacy-12",
+      "legacy-13",
+      "legacy-14",
+      "legacy-16",
+      "legacy-17",
+      "legacy-18",
+      "legacy-19",
+      "legacy-25",
+      "legacy-26",
+      "legacy-27",
+      "legacy-28",
+      "legacy-29",
+      "legacy-31",
+      "legacy-32",
+      "legacy-33",
+      "legacy-34",
+      "legacy-36",
+      "legacy-37",
+      "legacy-38",
+      "legacy-39",
+      "legacy-40",
+      "legacy-41",
+      "legacy-42",
+      "legacy-43",
+      "legacy-44",
+      "legacy-45",
+      "legacy-46",
+      "legacy-47",
+      "legacy-48",
+      "legacy-49",
+      "legacy-50",
+      "legacy-51",
+      "legacy-52",
+      "legacy-53",
+      "legacy-54",
+      "legacy-55",
+      "legacy-56",
+      "legacy-57",
+      "legacy-59",
+      "legacy-62",
+      "legacy-65",
+      "legacy-66",
+      "legacy-67",
+      "0001-remove-tokens-from-groups",
+      "0002-normalize-bool-content-v2",
+      "0002-clean-shape-interactions",
+      "0003-fix-root-shape",
+      "0003-convert-path-content-v2",
+      "0005-deprecate-image-type",
+      "0006-fix-old-texts-fills",
+      "0008-fix-library-colors-v4",
+      "0009-clean-library-colors",
+      "0009-add-partial-text-touched-flags",
+      "0010-fix-swap-slots-pointing-non-existent-shapes",
+      "0011-fix-invalid-text-touched-flags",
+      "0012-fix-position-data",
+      "0013-fix-component-path",
+      "0013-clear-invalid-strokes-and-fills",
+      "0014-fix-tokens-lib-duplicate-ids",
+      "0014-clear-components-nil-objects",
+      "0015-fix-text-attrs-blank-strings",
+      "0015-clean-shadow-color",
+      "0016-copy-fills-from-position-data-to-text-node",
+      "0017-fix-layout-flex-dir",
+      "0018-remove-unneeded-objects-from-components",
+      "0019-fix-missing-swap-slots",
+      "0020-sync-component-id-with-near-main",
+      "0021-fix-shape-svg-attrs",
+      "0022-normalize-component-root-and-resync",
+      "0023-repair-token-themes-with-inexistent-sets",
+      "0024b-fix-stroke-cap-placement",
+      "0025-repair-empty-text-content",
+      "0026-fix-svg-raw-shapes-uuids"
+     ]
+    },
+    "version": 67,
+    "project-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af34b1ea"
+    ],
+    "created-at": [
+     "inst",
+     1797452617945
+    ],
+    "backend": "db",
+    "data": {
+     "pages": [
+      [
+       "uuid",
+       "69b11a1b-8289-80f2-8009-1b65af3661ab"
+      ]
+     ],
+     "pages-index": {
+      "69b11a1b-8289-80f2-8009-1b65af3661ab": {
+       "objects": {
+        "00000000-0000-0000-0000-000000000000": {
+         "__tag": "~#shape",
+         "val": {
+          "y": 0,
+          "hide-fill-on-export": false,
+          "transform": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "rotation": 0,
+          "name": "Root Frame",
+          "width": 0.01,
+          "type": [
+           "kw",
+           "frame"
+          ],
+          "points": [
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.0,
+             "y": 0.0
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.01,
+             "y": 0.0
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.01,
+             "y": 0.01
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.0,
+             "y": 0.01
+            }
+           }
+          ],
+          "r2": 0,
+          "proportion-lock": false,
+          "transform-inverse": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "r3": 0,
+          "r1": 0,
+          "id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "parent-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "frame-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "strokes": [],
+          "x": 0,
+          "proportion": 1.0,
+          "r4": 0,
+          "selrect": {
+           "__tag": "~#rect",
+           "val": {
+            "x": 0,
+            "y": 0,
+            "width": 0.01,
+            "height": 0.01,
+            "x1": 0,
+            "y1": 0,
+            "x2": 0.01,
+            "y2": 0.01
+           }
+          },
+          "fills": [
+           {
+            "fill-color": "#FFFFFF",
+            "fill-opacity": 1
+           }
+          ],
+          "flip-x": null,
+          "height": 0.01,
+          "flip-y": null,
+          "shapes": [
+           [
+            "uuid",
+            "0fb97010-ab00-4142-81f4-db811872204a"
+           ],
+           [
+            "uuid",
+            "aa80e459-8c61-4ad9-9b47-b35f1b5eb60a"
+           ]
+          ]
+         }
+        },
+        "0fb97010-ab00-4142-81f4-db811872204a": {
+         "__tag": "~#shape",
+         "val": {
+          "y": 20,
+          "transform": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "rotation": 0,
+          "grow-type": [
+           "kw",
+           "fixed"
+          ],
+          "hide-in-viewer": false,
+          "name": "Oracle Rect",
+          "width": 100,
+          "type": [
+           "kw",
+           "rect"
+          ],
+          "points": [
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 10,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 110,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 110,
+             "y": 70
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 10,
+             "y": 70
+            }
+           }
+          ],
+          "r2": 0,
+          "proportion-lock": false,
+          "transform-inverse": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "r3": 0,
+          "r1": 0,
+          "id": [
+           "uuid",
+           "0fb97010-ab00-4142-81f4-db811872204a"
+          ],
+          "parent-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "frame-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "strokes": [],
+          "x": 10,
+          "proportion": 1,
+          "r4": 0,
+          "selrect": {
+           "__tag": "~#rect",
+           "val": {
+            "x": 10,
+            "y": 20,
+            "width": 100,
+            "height": 50,
+            "x1": 10,
+            "y1": 20,
+            "x2": 110,
+            "y2": 70
+           }
+          },
+          "fills": [
+           {
+            "fill-color": "#FF0000",
+            "fill-opacity": 1
+           }
+          ],
+          "flip-x": null,
+          "height": 50,
+          "flip-y": null,
+          "shapes": []
+         }
+        },
+        "aa80e459-8c61-4ad9-9b47-b35f1b5eb60a": {
+         "__tag": "~#shape",
+         "val": {
+          "y": 20,
+          "transform": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "rotation": 0,
+          "grow-type": [
+           "kw",
+           "fixed"
+          ],
+          "hide-in-viewer": false,
+          "name": "Comp Rect",
+          "width": 80,
+          "type": [
+           "kw",
+           "rect"
+          ],
+          "points": [
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 200,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 280,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 280,
+             "y": 60
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 200,
+             "y": 60
+            }
+           }
+          ],
+          "r2": 0,
+          "component-root": true,
+          "proportion-lock": false,
+          "transform-inverse": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "r3": 0,
+          "r1": 0,
+          "id": [
+           "uuid",
+           "aa80e459-8c61-4ad9-9b47-b35f1b5eb60a"
+          ],
+          "parent-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "component-id": [
+           "uuid",
+           "c172e968-526b-4c00-83c0-969bad9888e1"
+          ],
+          "frame-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "strokes": [],
+          "x": 200,
+          "proportion": 1,
+          "r4": 0,
+          "selrect": {
+           "__tag": "~#rect",
+           "val": {
+            "x": 200,
+            "y": 20,
+            "width": 80,
+            "height": 40,
+            "x1": 200,
+            "y1": 20,
+            "x2": 280,
+            "y2": 60
+           }
+          },
+          "fills": [
+           {
+            "fill-color": "#00FF00",
+            "fill-opacity": 1
+           }
+          ],
+          "flip-x": null,
+          "height": 40,
+          "flip-y": null,
+          "shapes": []
+         }
+        }
+       },
+       "id": [
+        "uuid",
+        "69b11a1b-8289-80f2-8009-1b65af3661ab"
+       ],
+       "name": "Page 1"
+      }
+     },
+     "id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af3661aa"
+     ],
+     "options": {
+      "components-v2": true,
+      "base-font-size": "16px"
+     },
+     "tokens-lib": {
+      "__tag": "~#penpot/tokens-lib",
+      "val": {
+       "sets": {
+        "__tag": "~#ordered-map",
+        "val": [
+         [
+          "S-Set 1",
+          {
+           "__tag": "~#penpot/token-set",
+           "val": {
+            "id": [
+             "uuid",
+             "6f67aeff-1ed2-4266-8517-d0e0f4c2f802"
+            ],
+            "name": "Set 1",
+            "description": "",
+            "modified-at": [
+             "inst",
+             1797452618034
+            ],
+            "tokens": {
+             "__tag": "~#ordered-map",
+             "val": [
+              [
+               "brand",
+               {
+                "__tag": "~#penpot/token",
+                "val": {
+                 "id": [
+                  "uuid",
+                  "9254f7ef-0322-4714-8cd0-cf3b9f72ac26"
+                 ],
+                 "name": "brand",
+                 "type": [
+                  "kw",
+                  "color"
+                 ],
+                 "value": "#3366FF",
+                 "description": "",
+                 "modified-at": [
+                  "inst",
+                  1797452618034
+                 ]
+                }
+               }
+              ]
+             ]
+            }
+           }
+          }
+         ]
+        ]
+       },
+       "themes": {
+        "__tag": "~#ordered-map",
+        "val": [
+         [
+          "",
+          {
+           "__tag": "~#ordered-map",
+           "val": [
+            [
+             "__PENPOT__HIDDEN__TOKEN__THEME__",
+             {
+              "__tag": "~#penpot/token-theme",
+              "val": {
+               "id": [
+                "uuid",
+                "00000000-0000-0000-0000-000000000000"
+               ],
+               "name": "__PENPOT__HIDDEN__TOKEN__THEME__",
+               "group": "",
+               "description": "",
+               "is-source": false,
+               "external-id": "",
+               "modified-at": [
+                "inst",
+                1797450000000
+               ],
+               "sets": {
+                "__tag": "~#set",
+                "val": []
+               }
+              }
+             }
+            ]
+           ]
+          }
+         ]
+        ]
+       },
+       "active-themes": {
+        "__tag": "~#set",
+        "val": []
+       }
+      }
+     },
+     "components": {
+      "c172e968-526b-4c00-83c0-969bad9888e1": {
+       "path": "",
+       "deleted": true,
+       "main-instance-id": [
+        "uuid",
+        "aa80e459-8c61-4ad9-9b47-b35f1b5eb60a"
+       ],
+       "objects": {
+        "aa80e459-8c61-4ad9-9b47-b35f1b5eb60a": {
+         "__tag": "~#shape",
+         "val": {
+          "y": 20,
+          "transform": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "rotation": 0,
+          "grow-type": [
+           "kw",
+           "fixed"
+          ],
+          "hide-in-viewer": false,
+          "name": "Comp Rect",
+          "width": 80,
+          "type": [
+           "kw",
+           "rect"
+          ],
+          "points": [
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 200,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 280,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 280,
+             "y": 60
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 200,
+             "y": 60
+            }
+           }
+          ],
+          "r2": 0,
+          "component-root": true,
+          "proportion-lock": false,
+          "transform-inverse": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "r3": 0,
+          "r1": 0,
+          "id": [
+           "uuid",
+           "aa80e459-8c61-4ad9-9b47-b35f1b5eb60a"
+          ],
+          "parent-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "component-id": [
+           "uuid",
+           "c172e968-526b-4c00-83c0-969bad9888e1"
+          ],
+          "frame-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "strokes": [],
+          "x": 200,
+          "proportion": 1,
+          "r4": 0,
+          "selrect": {
+           "__tag": "~#rect",
+           "val": {
+            "x": 200,
+            "y": 20,
+            "width": 80,
+            "height": 40,
+            "x1": 200,
+            "y1": 20,
+            "x2": 280,
+            "y2": 60
+           }
+          },
+          "fills": [
+           {
+            "fill-color": "#00FF00",
+            "fill-opacity": 1
+           }
+          ],
+          "flip-x": null,
+          "height": 40,
+          "flip-y": null,
+          "shapes": []
+         }
+        }
+       },
+       "name": "Comp",
+       "modified-at": [
+        "inst",
+        1797452618084
+       ],
+       "main-instance-page": [
+        "uuid",
+        "69b11a1b-8289-80f2-8009-1b65af3661ab"
+       ],
+       "id": [
+        "uuid",
+        "c172e968-526b-4c00-83c0-969bad9888e1"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "command": "get-file",
+   "method": "GET",
+   "params": {
+    "id": "69b11a1b-8289-80f2-8009-1b65af3661aa"
+   },
+   "status": 200,
+   "response": {
+    "features": {
+     "__tag": "~#set",
+     "val": [
+      "fdata/path-data",
+      "plugins/runtime",
+      "design-tokens/v1",
+      "variants/v1",
+      "layout/grid",
+      "styles/v2",
+      "fdata/objects-map",
+      "tokens/numeric-input",
+      "render-wasm/v1",
+      "components/v2",
+      "fdata/shape-data-type"
+     ]
+    },
+    "team-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af1cae33"
+    ],
+    "permissions": {
+     "type": [
+      "kw",
+      "membership"
+     ],
+     "is-owner": true,
+     "is-admin": true,
+     "can-edit": true,
+     "can-read": true,
+     "is-logged": true
+    },
+    "has-media-trimmed": false,
+    "comment-thread-seqn": 0,
+    "name": "Oracle file",
+    "revn": 5,
+    "modified-at": [
+     "inst",
+     1797452618083
+    ],
+    "vern": 0,
+    "id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af3661aa"
+    ],
+    "is-shared": false,
+    "migrations": {
+     "__tag": "~#ordered-set",
+     "val": [
+      "legacy-2",
+      "legacy-3",
+      "legacy-5",
+      "legacy-6",
+      "legacy-7",
+      "legacy-8",
+      "legacy-9",
+      "legacy-10",
+      "legacy-11",
+      "legacy-12",
+      "legacy-13",
+      "legacy-14",
+      "legacy-16",
+      "legacy-17",
+      "legacy-18",
+      "legacy-19",
+      "legacy-25",
+      "legacy-26",
+      "legacy-27",
+      "legacy-28",
+      "legacy-29",
+      "legacy-31",
+      "legacy-32",
+      "legacy-33",
+      "legacy-34",
+      "legacy-36",
+      "legacy-37",
+      "legacy-38",
+      "legacy-39",
+      "legacy-40",
+      "legacy-41",
+      "legacy-42",
+      "legacy-43",
+      "legacy-44",
+      "legacy-45",
+      "legacy-46",
+      "legacy-47",
+      "legacy-48",
+      "legacy-49",
+      "legacy-50",
+      "legacy-51",
+      "legacy-52",
+      "legacy-53",
+      "legacy-54",
+      "legacy-55",
+      "legacy-56",
+      "legacy-57",
+      "legacy-59",
+      "legacy-62",
+      "legacy-65",
+      "legacy-66",
+      "legacy-67",
+      "0001-remove-tokens-from-groups",
+      "0002-normalize-bool-content-v2",
+      "0002-clean-shape-interactions",
+      "0003-fix-root-shape",
+      "0003-convert-path-content-v2",
+      "0005-deprecate-image-type",
+      "0006-fix-old-texts-fills",
+      "0008-fix-library-colors-v4",
+      "0009-clean-library-colors",
+      "0009-add-partial-text-touched-flags",
+      "0010-fix-swap-slots-pointing-non-existent-shapes",
+      "0011-fix-invalid-text-touched-flags",
+      "0012-fix-position-data",
+      "0013-fix-component-path",
+      "0013-clear-invalid-strokes-and-fills",
+      "0014-fix-tokens-lib-duplicate-ids",
+      "0014-clear-components-nil-objects",
+      "0015-fix-text-attrs-blank-strings",
+      "0015-clean-shadow-color",
+      "0016-copy-fills-from-position-data-to-text-node",
+      "0017-fix-layout-flex-dir",
+      "0018-remove-unneeded-objects-from-components",
+      "0019-fix-missing-swap-slots",
+      "0020-sync-component-id-with-near-main",
+      "0021-fix-shape-svg-attrs",
+      "0022-normalize-component-root-and-resync",
+      "0023-repair-token-themes-with-inexistent-sets",
+      "0024b-fix-stroke-cap-placement",
+      "0025-repair-empty-text-content",
+      "0026-fix-svg-raw-shapes-uuids"
+     ]
+    },
+    "version": 67,
+    "project-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af34b1ea"
+    ],
+    "created-at": [
+     "inst",
+     1797452617945
+    ],
+    "backend": "db",
+    "data": {
+     "pages": [
+      [
+       "uuid",
+       "69b11a1b-8289-80f2-8009-1b65af3661ab"
+      ]
+     ],
+     "pages-index": {
+      "69b11a1b-8289-80f2-8009-1b65af3661ab": {
+       "objects": {
+        "00000000-0000-0000-0000-000000000000": {
+         "__tag": "~#shape",
+         "val": {
+          "y": 0,
+          "hide-fill-on-export": false,
+          "transform": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "rotation": 0,
+          "name": "Root Frame",
+          "width": 0.01,
+          "type": [
+           "kw",
+           "frame"
+          ],
+          "points": [
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.0,
+             "y": 0.0
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.01,
+             "y": 0.0
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.01,
+             "y": 0.01
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 0.0,
+             "y": 0.01
+            }
+           }
+          ],
+          "r2": 0,
+          "proportion-lock": false,
+          "transform-inverse": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "r3": 0,
+          "r1": 0,
+          "id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "parent-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "frame-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "strokes": [],
+          "x": 0,
+          "proportion": 1.0,
+          "r4": 0,
+          "selrect": {
+           "__tag": "~#rect",
+           "val": {
+            "x": 0,
+            "y": 0,
+            "width": 0.01,
+            "height": 0.01,
+            "x1": 0,
+            "y1": 0,
+            "x2": 0.01,
+            "y2": 0.01
+           }
+          },
+          "fills": [
+           {
+            "fill-color": "#FFFFFF",
+            "fill-opacity": 1
+           }
+          ],
+          "flip-x": null,
+          "height": 0.01,
+          "flip-y": null,
+          "shapes": [
+           [
+            "uuid",
+            "0fb97010-ab00-4142-81f4-db811872204a"
+           ],
+           [
+            "uuid",
+            "aa80e459-8c61-4ad9-9b47-b35f1b5eb60a"
+           ]
+          ]
+         }
+        },
+        "0fb97010-ab00-4142-81f4-db811872204a": {
+         "__tag": "~#shape",
+         "val": {
+          "y": 20,
+          "transform": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "rotation": 0,
+          "grow-type": [
+           "kw",
+           "fixed"
+          ],
+          "hide-in-viewer": false,
+          "name": "Oracle Rect",
+          "width": 100,
+          "type": [
+           "kw",
+           "rect"
+          ],
+          "points": [
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 10,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 110,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 110,
+             "y": 70
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 10,
+             "y": 70
+            }
+           }
+          ],
+          "r2": 0,
+          "proportion-lock": false,
+          "transform-inverse": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "r3": 0,
+          "r1": 0,
+          "id": [
+           "uuid",
+           "0fb97010-ab00-4142-81f4-db811872204a"
+          ],
+          "parent-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "frame-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "strokes": [],
+          "x": 10,
+          "proportion": 1,
+          "r4": 0,
+          "selrect": {
+           "__tag": "~#rect",
+           "val": {
+            "x": 10,
+            "y": 20,
+            "width": 100,
+            "height": 50,
+            "x1": 10,
+            "y1": 20,
+            "x2": 110,
+            "y2": 70
+           }
+          },
+          "fills": [
+           {
+            "fill-color": "#FF0000",
+            "fill-opacity": 1
+           }
+          ],
+          "flip-x": null,
+          "height": 50,
+          "flip-y": null,
+          "shapes": []
+         }
+        },
+        "aa80e459-8c61-4ad9-9b47-b35f1b5eb60a": {
+         "__tag": "~#shape",
+         "val": {
+          "y": 20,
+          "transform": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "rotation": 0,
+          "grow-type": [
+           "kw",
+           "fixed"
+          ],
+          "hide-in-viewer": false,
+          "name": "Comp Rect",
+          "width": 80,
+          "type": [
+           "kw",
+           "rect"
+          ],
+          "points": [
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 200,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 280,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 280,
+             "y": 60
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 200,
+             "y": 60
+            }
+           }
+          ],
+          "r2": 0,
+          "component-root": true,
+          "proportion-lock": false,
+          "transform-inverse": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "r3": 0,
+          "r1": 0,
+          "id": [
+           "uuid",
+           "aa80e459-8c61-4ad9-9b47-b35f1b5eb60a"
+          ],
+          "parent-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "component-id": [
+           "uuid",
+           "c172e968-526b-4c00-83c0-969bad9888e1"
+          ],
+          "frame-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "strokes": [],
+          "x": 200,
+          "proportion": 1,
+          "r4": 0,
+          "selrect": {
+           "__tag": "~#rect",
+           "val": {
+            "x": 200,
+            "y": 20,
+            "width": 80,
+            "height": 40,
+            "x1": 200,
+            "y1": 20,
+            "x2": 280,
+            "y2": 60
+           }
+          },
+          "fills": [
+           {
+            "fill-color": "#00FF00",
+            "fill-opacity": 1
+           }
+          ],
+          "flip-x": null,
+          "height": 40,
+          "flip-y": null,
+          "shapes": []
+         }
+        }
+       },
+       "id": [
+        "uuid",
+        "69b11a1b-8289-80f2-8009-1b65af3661ab"
+       ],
+       "name": "Page 1"
+      }
+     },
+     "id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af3661aa"
+     ],
+     "options": {
+      "components-v2": true,
+      "base-font-size": "16px"
+     },
+     "tokens-lib": {
+      "__tag": "~#penpot/tokens-lib",
+      "val": {
+       "sets": {
+        "__tag": "~#ordered-map",
+        "val": [
+         [
+          "S-Set 1",
+          {
+           "__tag": "~#penpot/token-set",
+           "val": {
+            "id": [
+             "uuid",
+             "6f67aeff-1ed2-4266-8517-d0e0f4c2f802"
+            ],
+            "name": "Set 1",
+            "description": "",
+            "modified-at": [
+             "inst",
+             1797452618034
+            ],
+            "tokens": {
+             "__tag": "~#ordered-map",
+             "val": [
+              [
+               "brand",
+               {
+                "__tag": "~#penpot/token",
+                "val": {
+                 "id": [
+                  "uuid",
+                  "9254f7ef-0322-4714-8cd0-cf3b9f72ac26"
+                 ],
+                 "name": "brand",
+                 "type": [
+                  "kw",
+                  "color"
+                 ],
+                 "value": "#3366FF",
+                 "description": "",
+                 "modified-at": [
+                  "inst",
+                  1797452618034
+                 ]
+                }
+               }
+              ]
+             ]
+            }
+           }
+          }
+         ]
+        ]
+       },
+       "themes": {
+        "__tag": "~#ordered-map",
+        "val": [
+         [
+          "",
+          {
+           "__tag": "~#ordered-map",
+           "val": [
+            [
+             "__PENPOT__HIDDEN__TOKEN__THEME__",
+             {
+              "__tag": "~#penpot/token-theme",
+              "val": {
+               "id": [
+                "uuid",
+                "00000000-0000-0000-0000-000000000000"
+               ],
+               "name": "__PENPOT__HIDDEN__TOKEN__THEME__",
+               "group": "",
+               "description": "",
+               "is-source": false,
+               "external-id": "",
+               "modified-at": [
+                "inst",
+                1797450000000
+               ],
+               "sets": {
+                "__tag": "~#set",
+                "val": []
+               }
+              }
+             }
+            ]
+           ]
+          }
+         ]
+        ]
+       },
+       "active-themes": {
+        "__tag": "~#set",
+        "val": []
+       }
+      }
+     },
+     "components": {
+      "c172e968-526b-4c00-83c0-969bad9888e1": {
+       "path": "",
+       "deleted": true,
+       "main-instance-id": [
+        "uuid",
+        "aa80e459-8c61-4ad9-9b47-b35f1b5eb60a"
+       ],
+       "objects": {
+        "aa80e459-8c61-4ad9-9b47-b35f1b5eb60a": {
+         "__tag": "~#shape",
+         "val": {
+          "y": 20,
+          "transform": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "rotation": 0,
+          "grow-type": [
+           "kw",
+           "fixed"
+          ],
+          "hide-in-viewer": false,
+          "name": "Comp Rect",
+          "width": 80,
+          "type": [
+           "kw",
+           "rect"
+          ],
+          "points": [
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 200,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 280,
+             "y": 20
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 280,
+             "y": 60
+            }
+           },
+           {
+            "__tag": "~#point",
+            "val": {
+             "x": 200,
+             "y": 60
+            }
+           }
+          ],
+          "r2": 0,
+          "component-root": true,
+          "proportion-lock": false,
+          "transform-inverse": {
+           "__tag": "~#matrix",
+           "val": {
+            "a": 1.0,
+            "b": 0.0,
+            "c": 0.0,
+            "d": 1.0,
+            "e": 0.0,
+            "f": 0.0
+           }
+          },
+          "r3": 0,
+          "r1": 0,
+          "id": [
+           "uuid",
+           "aa80e459-8c61-4ad9-9b47-b35f1b5eb60a"
+          ],
+          "parent-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "component-id": [
+           "uuid",
+           "c172e968-526b-4c00-83c0-969bad9888e1"
+          ],
+          "frame-id": [
+           "uuid",
+           "00000000-0000-0000-0000-000000000000"
+          ],
+          "strokes": [],
+          "x": 200,
+          "proportion": 1,
+          "r4": 0,
+          "selrect": {
+           "__tag": "~#rect",
+           "val": {
+            "x": 200,
+            "y": 20,
+            "width": 80,
+            "height": 40,
+            "x1": 200,
+            "y1": 20,
+            "x2": 280,
+            "y2": 60
+           }
+          },
+          "fills": [
+           {
+            "fill-color": "#00FF00",
+            "fill-opacity": 1
+           }
+          ],
+          "flip-x": null,
+          "height": 40,
+          "flip-y": null,
+          "shapes": []
+         }
+        }
+       },
+       "name": "Comp",
+       "modified-at": [
+        "inst",
+        1797452618084
+       ],
+       "main-instance-page": [
+        "uuid",
+        "69b11a1b-8289-80f2-8009-1b65af3661ab"
+       ],
+       "id": [
+        "uuid",
+        "c172e968-526b-4c00-83c0-969bad9888e1"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "command": "create-comment-thread",
+   "method": "POST",
+   "params": [
+    "^ ",
+    "~:file-id",
+    "~u69b11a1b-8289-80f2-8009-1b65af3661aa",
+    "~:page-id",
+    "~u69b11a1b-8289-80f2-8009-1b65af3661ab",
+    "~:position",
+    [
+     "^ ",
+     "~:x",
+     10,
+     "~:y",
+     20
+    ],
+    "~:content",
+    "Oracle thread",
+    "~:frame-id",
+    "~u00000000-0000-0000-0000-000000000000",
+    "~:href",
+    "http://localhost:9001/#/workspace/69b11a1b-8289-80f2-8009-1b65af34b1ea/69b11a1b-8289-80f2-8009-1b65af3661aa"
+   ],
+   "status": 200,
+   "response": {
+    "page-name": "Page 1",
+    "owner-fullname": "Oracle User",
+    "file-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af3661aa"
+    ],
+    "participants": {
+     "__tag": "~#set",
+     "val": [
+      [
+       "uuid",
+       "69b11a1b-8289-80f2-8009-1b65af1c0cf2"
+      ]
+     ]
+    },
+    "owner-photo-id": null,
+    "modified-at": [
+     "inst",
+     1797452618111
+    ],
+    "page-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af3661ab"
+    ],
+    "id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af60f229"
+    ],
+    "seqn": 1,
+    "is-resolved": false,
+    "owner-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af1c0cf2"
+    ],
+    "position": {
+     "__tag": "~#point",
+     "val": {
+      "x": 10.0,
+      "y": 20.0
+     }
+    },
+    "comment-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af612073"
+    ],
+    "frame-id": [
+     "uuid",
+     "00000000-0000-0000-0000-000000000000"
+    ],
+    "created-at": [
+     "inst",
+     1797452618111
+    ],
+    "owner-email": "oracle-2374b91907@local.test"
+   }
+  },
+  {
+   "command": "get-comment-threads",
+   "method": "GET",
+   "params": {
+    "file-id": "69b11a1b-8289-80f2-8009-1b65af3661aa"
+   },
+   "status": 200,
+   "response": [
+    {
+     "page-name": "Page 1",
+     "team-id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af1cae33"
+     ],
+     "owner-fullname": "Oracle User",
+     "file-id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af3661aa"
+     ],
+     "participants": {
+      "__tag": "~#set",
+      "val": [
+       [
+        "uuid",
+        "69b11a1b-8289-80f2-8009-1b65af1c0cf2"
+       ]
+      ]
+     },
+     "content": "Oracle thread",
+     "count-unread-comments": 1,
+     "count-comments": 1,
+     "modified-at": [
+      "inst",
+      1797452618111
+     ],
+     "page-id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af3661ab"
+     ],
+     "id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af60f229"
+     ],
+     "file-name": "Oracle file",
+     "seqn": 1,
+     "is-resolved": false,
+     "owner-id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af1c0cf2"
+     ],
+     "position": {
+      "__tag": "~#point",
+      "val": {
+       "x": 10.0,
+       "y": 20.0
+      }
+     },
+     "frame-id": [
+      "uuid",
+      "00000000-0000-0000-0000-000000000000"
+     ],
+     "project-id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af34b1ea"
+     ],
+     "created-at": [
+      "inst",
+      1797452618111
+     ],
+     "owner-email": "oracle-2374b91907@local.test"
+    }
+   ]
+  },
+  {
+   "command": "get-unread-comment-threads",
+   "method": "GET",
+   "params": {
+    "file-id": "69b11a1b-8289-80f2-8009-1b65af3661aa",
+    "team-id": "69b11a1b-8289-80f2-8009-1b65af1cae33"
+   },
+   "status": 200,
+   "response": [
+    {
+     "page-name": "Page 1",
+     "team-id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af1cae33"
+     ],
+     "owner-fullname": "Oracle User",
+     "file-id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af3661aa"
+     ],
+     "participants": {
+      "__tag": "~#set",
+      "val": [
+       [
+        "uuid",
+        "69b11a1b-8289-80f2-8009-1b65af1c0cf2"
+       ]
+      ]
+     },
+     "content": "Oracle thread",
+     "count-unread-comments": 1,
+     "count-comments": 1,
+     "modified-at": [
+      "inst",
+      1797452618111
+     ],
+     "page-id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af3661ab"
+     ],
+     "id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af60f229"
+     ],
+     "file-name": "Oracle file",
+     "seqn": 1,
+     "is-resolved": false,
+     "owner-id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af1c0cf2"
+     ],
+     "position": {
+      "__tag": "~#point",
+      "val": {
+       "x": 10.0,
+       "y": 20.0
+      }
+     },
+     "frame-id": [
+      "uuid",
+      "00000000-0000-0000-0000-000000000000"
+     ],
+     "project-id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af34b1ea"
+     ],
+     "created-at": [
+      "inst",
+      1797452618111
+     ],
+     "owner-email": "oracle-2374b91907@local.test"
+    }
+   ]
+  },
+  {
+   "command": "create-comment",
+   "method": "POST",
+   "params": [
+    "^ ",
+    "~:thread-id",
+    "~u69b11a1b-8289-80f2-8009-1b65af60f229",
+    "~:content",
+    "Oracle comment"
+   ],
+   "status": 200,
+   "response": {
+    "mentions": {
+     "__tag": "~#set",
+     "val": []
+    },
+    "owner-fullname": "Oracle User",
+    "file-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af3661aa"
+    ],
+    "content": "Oracle comment",
+    "owner-photo-id": null,
+    "modified-at": [
+     "inst",
+     1797452618134
+    ],
+    "id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af666bea"
+    ],
+    "owner-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af1c0cf2"
+    ],
+    "thread-id": [
+     "uuid",
+     "69b11a1b-8289-80f2-8009-1b65af60f229"
+    ],
+    "created-at": [
+     "inst",
+     1797452618134
+    ],
+    "owner-email": "oracle-2374b91907@local.test"
+   }
+  },
+  {
+   "command": "get-comment-threads",
+   "method": "GET",
+   "params": {
+    "file-id": "69b11a1b-8289-80f2-8009-1b65af3661aa"
+   },
+   "status": 200,
+   "response": [
+    {
+     "page-name": "Page 1",
+     "team-id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af1cae33"
+     ],
+     "owner-fullname": "Oracle User",
+     "file-id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af3661aa"
+     ],
+     "participants": {
+      "__tag": "~#set",
+      "val": [
+       [
+        "uuid",
+        "69b11a1b-8289-80f2-8009-1b65af1c0cf2"
+       ]
+      ]
+     },
+     "content": "Oracle thread",
+     "count-unread-comments": 0,
+     "count-comments": 2,
+     "modified-at": [
+      "inst",
+      1797452618134
+     ],
+     "page-id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af3661ab"
+     ],
+     "id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af60f229"
+     ],
+     "file-name": "Oracle file",
+     "seqn": 1,
+     "is-resolved": false,
+     "owner-id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af1c0cf2"
+     ],
+     "position": {
+      "__tag": "~#point",
+      "val": {
+       "x": 10.0,
+       "y": 20.0
+      }
+     },
+     "frame-id": [
+      "uuid",
+      "00000000-0000-0000-0000-000000000000"
+     ],
+     "project-id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af34b1ea"
+     ],
+     "created-at": [
+      "inst",
+      1797452618111
+     ],
+     "owner-email": "oracle-2374b91907@local.test"
+    }
+   ]
+  },
+  {
+   "command": "get-profiles-for-file-comments",
+   "method": "GET",
+   "params": {
+    "file-id": "69b11a1b-8289-80f2-8009-1b65af3661aa"
+   },
+   "status": 200,
+   "response": [
+    {
+     "id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af1c0cf2"
+     ],
+     "email": "oracle-2374b91907@local.test",
+     "name": "Oracle User",
+     "fullname": "Oracle User",
+     "is-active": true
+    }
+   ]
+  },
+  {
+   "command": "update-comment",
+   "method": "POST",
+   "params": [
+    "^ ",
+    "~:id",
+    "~u69b11a1b-8289-80f2-8009-1b65af666bea",
+    "~:content",
+    "Oracle comment edited"
+   ],
+   "status": 204,
+   "response": null
+  },
+  {
+   "command": "update-comment-thread",
+   "method": "POST",
+   "params": [
+    "^ ",
+    "~:id",
+    "~u69b11a1b-8289-80f2-8009-1b65af60f229",
+    "~:is-resolved",
+    true
+   ],
+   "status": 204,
+   "response": null
+  },
+  {
+   "command": "get-comment-threads",
+   "method": "GET",
+   "params": {
+    "file-id": "69b11a1b-8289-80f2-8009-1b65af3661aa"
+   },
+   "status": 200,
+   "response": [
+    {
+     "page-name": "Page 1",
+     "team-id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af1cae33"
+     ],
+     "owner-fullname": "Oracle User",
+     "file-id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af3661aa"
+     ],
+     "participants": {
+      "__tag": "~#set",
+      "val": [
+       [
+        "uuid",
+        "69b11a1b-8289-80f2-8009-1b65af1c0cf2"
+       ]
+      ]
+     },
+     "content": "Oracle thread",
+     "count-unread-comments": 0,
+     "count-comments": 2,
+     "modified-at": [
+      "inst",
+      1797452618152
+     ],
+     "page-id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af3661ab"
+     ],
+     "id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af60f229"
+     ],
+     "file-name": "Oracle file",
+     "seqn": 1,
+     "is-resolved": true,
+     "owner-id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af1c0cf2"
+     ],
+     "position": {
+      "__tag": "~#point",
+      "val": {
+       "x": 10.0,
+       "y": 20.0
+      }
+     },
+     "frame-id": [
+      "uuid",
+      "00000000-0000-0000-0000-000000000000"
+     ],
+     "project-id": [
+      "uuid",
+      "69b11a1b-8289-80f2-8009-1b65af34b1ea"
+     ],
+     "created-at": [
+      "inst",
+      1797452618111
+     ],
+     "owner-email": "oracle-2374b91907@local.test"
+    }
+   ]
+  },
+  {
+   "command": "get-fonts",
+   "method": "GET",
+   "params": null,
+   "status": 404,
+   "response": {
+    "type": [
+     "kw",
+     "not-found"
+    ]
+   }
+  }
+ ]
+}

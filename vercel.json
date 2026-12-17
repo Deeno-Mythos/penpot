@@ -1,0 +1,6 @@
+{
+  "outputDirectory": "desktop/src-tauri/resources/offline/frontend",
+  "rewrites": [
+    { "source": "/js/config.js", "destination": "/api/config" }
+  ]
+}

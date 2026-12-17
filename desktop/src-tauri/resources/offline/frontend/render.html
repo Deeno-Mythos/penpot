@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <title>Penpot - Render</title>
+
+    <link rel="icon" href="images/favicon.png?version=2.18.7-1794216648" />
+
+    <script>
+      globalThis.penpotVersion = "2.18.7";
+      globalThis.penpotVersionTag = "2.18.7-1794216648";
+      globalThis.penpotBuildDate = "Mon, 09 Nov 2026 09:30:48 +0000";
+    </script>
+
+    <script src="./js/config-render.js?version=2.18.7-1794216648"></script>
+    <script src="./js/polyfills.js?version=2.18.7-1794216648"></script>
+    <script type="importmap">{"imports":{"./js/shared.js":"./js/shared.js?version=2.18.7-1794216648","./js/main.js":"./js/main.js?version=2.18.7-1794216648","./js/render.js":"./js/render.js?version=2.18.7-1794216648","./js/render-wasm.js":"./js/render-wasm.js?version=2.18.7-1794216648","./js/rasterizer.js":"./js/rasterizer.js?version=2.18.7-1794216648","./js/main-dashboard.js":"./js/main-dashboard.js?version=2.18.7-1794216648","./js/main-auth.js":"./js/main-auth.js?version=2.18.7-1794216648","./js/main-viewer.js":"./js/main-viewer.js?version=2.18.7-1794216648","./js/main-settings.js":"./js/main-settings.js?version=2.18.7-1794216648","./js/main-workspace.js":"./js/main-workspace.js?version=2.18.7-1794216648","./js/util-highlight.js":"./js/util-highlight.js?version=2.18.7-1794216648"}}</script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="./js/libs.js?version=2.18.7-1794216648"></script>
+    <script type="module">
+      import { init } from "./js/render.js";
+      init();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Penpot Desktop</title>
+<style>
+  :root {
+    --bg: #191a23; --panel: #232433; --panel2: #2b2c3d; --text: #ececf1;
+    --muted: #9a9bb0; --accent: #7b61ff; --accent2: #9d8bff;
+    --ok: #3dd68c; --bad: #ff6b6b; --warn: #ffb84d; --border: #383a52;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    background: radial-gradient(1100px 600px at 70% -10%, #2c2a4a 0%, var(--bg) 55%);
+    color: var(--text); min-height: 100vh; display: flex; align-items: center; justify-content: center;
+  }
+  main { width: min(800px, 92vw); padding: 40px 0 56px; }
+  .badge {
+    display: inline-block; font-size: 12px; letter-spacing: .14em; text-transform: uppercase;
+    color: var(--accent2); border: 1px solid var(--border); border-radius: 999px; padding: 5px 12px; margin-bottom: 18px;
+  }
+  h1 { font-size: 38px; margin: 0 0 10px; font-weight: 650; }
+  h1 span { color: var(--accent2); }
+  p.lead { color: var(--muted); font-size: 16px; line-height: 1.55; margin: 0 0 26px; max-width: 680px; }
+  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 16px; padding: 22px 24px; margin-bottom: 16px; }
+  .row { display: flex; align-items: center; gap: 12px; padding: 9px 0; font-size: 15px; }
+  .row + .row { border-top: 1px solid #2e2f45; }
+  .dot { width: 11px; height: 11px; border-radius: 50%; background: var(--warn); flex: none; box-shadow: 0 0 0 4px #ffb84d22; }
+  .dot.ok { background: var(--ok); box-shadow: 0 0 0 4px #3dd68c22; }
+  .dot.bad { background: var(--bad); box-shadow: 0 0 0 4px #ff6b6b22; }
+  .row .label { flex: 1; }
+  .row .detail { color: var(--muted); font-size: 13px; font-family: Consolas, monospace; word-break: break-all; text-align: right; max-width: 55%; }
+  .hint { color: var(--warn); font-size: 14px; line-height: 1.55; margin: 4px 0 0; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  button {
+    font: inherit; font-size: 15px; font-weight: 600; border-radius: 10px; padding: 12px 22px;
+    border: 1px solid var(--border); background: var(--panel2); color: var(--text); cursor: pointer;
+  }
+  button:hover:not(:disabled) { border-color: var(--accent); }
+  button:disabled { opacity: .45; cursor: wait; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  button.primary:hover:not(:disabled) { background: #6a4fff; }
+  button.danger:hover:not(:disabled) { border-color: var(--bad); color: var(--bad); }
+  label.check { color: var(--muted); font-size: 14px; display: flex; gap: 8px; align-items: center; cursor: pointer; }
+  .spinner {
+    width: 18px; height: 18px; border-radius: 50%; flex: none;
+    border: 3px solid var(--border); border-top-color: var(--accent2);
+    animation: spin 0.9s linear infinite; display: none;
+  }
+  .spinner.on { display: inline-block; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  pre.log {
+    background: #14151f; border: 1px solid var(--border); border-radius: 12px; padding: 16px;
+    font-size: 12.5px; line-height: 1.5; color: #b9bcd4; max-height: 240px; overflow: auto;
+    white-space: pre-wrap; word-break: break-word; margin: 0;
+  }
+  code { font-family: Consolas, monospace; font-size: .92em; color: var(--accent2); }
+  .small { color: var(--muted); font-size: 13px; line-height: 1.6; }
+</style>
+</head>
+<body>
+<main>
+  <div class="badge">Tauri v2 · Fully offline · No Docker</div>
+  <h1>Penpot <span>Desktop</span></h1>
+  <p class="lead">
+    Everything runs on this PC: the embedded Rust backend and the Penpot frontend are
+    started locally on a free port. No Java, PostgreSQL, Redis or Docker needed.
+    Your files stay in this app's data folder.
+  </p>
+
+  <section class="card" aria-live="polite">
+    <div class="row"><span class="dot" id="dot-comp"></span><span class="label">Bundled components</span><span class="detail" id="val-comp">checking…</span></div>
+    <div class="row" id="row-pg"><span class="dot" id="dot-pg"></span><span class="label">PostgreSQL (bundled)</span><span class="detail" id="val-pg">checking…</span></div>
+    <div class="row" id="row-redis"><span class="dot" id="dot-redis"></span><span class="label">Redis (bundled)</span><span class="detail" id="val-redis">checking…</span></div>
+    <div class="row"><span class="dot" id="dot-back"></span><span class="label">Penpot backend</span><span class="detail" id="val-back">checking…</span></div>
+    <div class="row"><span class="dot" id="dot-front"></span><span class="label">Penpot frontend</span><span class="detail" id="val-front">checking…</span></div>
+    <p class="hint" id="hint" hidden></p>
+  </section>
+
+  <section class="card">
+    <div class="actions">
+      <span class="spinner" id="spinner"></span>
+      <button class="primary" id="btn-start">Start Penpot</button>
+      <button id="btn-open" disabled>Open Penpot</button>
+      <button class="danger" id="btn-stop">Stop stack</button>
+      <label class="check"><input type="checkbox" id="chk-auto" checked /> Open automatically when ready</label>
+    </div>
+    <p class="small" style="margin:14px 0 0">
+      First start creates the local database.
+      Closing the app stops the backend cleanly. To return to this launcher, restart the app.
+      Note: the exporter service is not bundled in this build, so file <em>export</em> actions are unavailable.
+    </p>
+  </section>
+
+  <pre class="log" id="log">Backend log will appear here…</pre>
+</main>
+
+<script>
+  const invoke = window.__TAURI__.core.invoke;
+  const PENPOT_URL = "http://localhost:9001";
+  const $ = (id) => document.getElementById(id);
+  let busy = false, redirected = false, lastLog = "", currentUrl = PENPOT_URL;
+
+  function setDot(id, state) { $(id).className = "dot" + (state === true ? " ok" : state === false ? " bad" : ""); }
+  async function refreshLog() {
+    try {
+      const tail = await invoke("get_log_tail");
+      if (tail && tail !== lastLog) {
+        lastLog = tail;
+        const el = $("log");
+        const lines = tail.split("\n").slice(-40).join("\n");
+        el.textContent = lines || "Backend log is empty…";
+        el.scrollTop = el.scrollHeight;
+      }
+    } catch (e) { /* launcher still starting */ }
+  }
+  function render(s) {
+    if (s.url) currentUrl = s.url;
+    $("row-pg").hidden = !!s.rust_backend;
+    $("row-redis").hidden = !!s.rust_backend;
+    setDot("dot-comp", s.components_present);
+    $("val-comp").textContent = s.component_detail;
+    setDot("dot-pg", s.postgres_up);
+    $("val-pg").textContent = s.postgres_up ? "running" : "stopped";
+    setDot("dot-redis", s.redis_up);
+    $("val-redis").textContent = s.redis_up ? "running" : "stopped";
+    setDot("dot-back", s.backend_up);
+    $("val-back").textContent = s.backend_up ? "ready (/readyz)" : "not ready";
+    setDot("dot-front", s.frontend_up);
+    $("val-front").textContent = s.frontend_up ? "HTTP responding" : "no response yet";
+    $("btn-open").disabled = !s.frontend_up;
+    $("btn-start").disabled = busy || !s.components_present || s.frontend_up;
+    $("btn-stop").disabled = busy || !(s.postgres_up || s.backend_up || s.frontend_up);
+    const hint = $("hint");
+    if (s.hint) { hint.hidden = false; hint.textContent = s.hint; } else { hint.hidden = true; }
+    if (s.frontend_up && $("chk-auto").checked && !redirected) {
+      redirected = true;
+      window.location.href = currentUrl;
+    }
+  }
+  async function poll() {
+    if (redirected) return;
+    try { render(await invoke("get_status")); } catch (e) {}
+    await refreshLog();
+  }
+  async function act(label, cmd) {
+    busy = true; $("spinner").classList.add("on");
+    $("btn-start").disabled = true; $("btn-stop").disabled = true;
+    try {
+      const r = await invoke(cmd);
+      $("log").textContent = (r.message || label + " done");
+    } catch (e) {
+      $("log").textContent = label + " error: " + e;
+    }
+    busy = false; $("spinner").classList.remove("on");
+    await poll();
+  }
+  $("btn-start").addEventListener("click", () => act("Start", "start_penpot"));
+  $("btn-stop").addEventListener("click", () => act("Stop", "stop_penpot"));
+  $("btn-open").addEventListener("click", () => { redirected = true; window.location.href = currentUrl; });
+  poll();
+  setInterval(poll, 2500);
+</script>
+</body>
+</html>
