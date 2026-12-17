@@ -1,6 +1,0 @@
-target/
-**/target/
-data/
-*.db
-.git
-node_modules
